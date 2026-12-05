@@ -1,0 +1,47 @@
+{
+  "name": "@openlibsdev/pdf-editor",
+  "version": "1.0.0",
+  "description": "PDF editing on PDFium (WebAssembly): change text in place keeping the layout, add text, pictures, highlights and drawings, hide fragments, rotate, delete, reorder and merge pages.",
+  "type": "module",
+  "main": "./src/pdf-editor.js",
+  "module": "./src/pdf-editor.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/pdf-editor.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "openlibs",
+    "esm",
+    "browser",
+    "pdf",
+    "editor"
+  ],
+  "license": "MIT",
+  "author": "OpenLibsDev",
+  "homepage": "https://openlibs.dev/en/app/pdf-editor/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OpenLibsDev/pdf-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OpenLibsDev/pdf-editor/issues"
+  },
+  "dependencies": {
+    "@embedpdf/pdfium": "^2.15.1",
+    "@openlibsdev/font-forge": "^1.0.0",
+    "@openlibsdev/image-forge": "^1.0.0"
+  }
+}
