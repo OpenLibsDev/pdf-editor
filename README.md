@@ -20,7 +20,7 @@ Or straight in a page, without a build step (jsDelivr resolves the dependencies)
 
 ```html
 <script type="module">
-  import PdfEditor from "https://cdn.jsdelivr.net/npm/@openlibsdev/pdf-editor@1.0.0/+esm";
+  import PdfEditor from "https://cdn.jsdelivr.net/npm/@openlibsdev/pdf-editor@1.0.1/+esm";
 </script>
 ```
 

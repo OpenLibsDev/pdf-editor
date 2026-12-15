@@ -41,7 +41,7 @@
 import { addBackend, textFontData } from "@openlibsdev/font-forge";
 import { listNamedColors, namedColorTexts, findNamedColor } from "@openlibsdev/image-forge";
 
-const APP = { name: "PDF-Editor", version: "1.0.0", created: "2026-11-13" };
+const APP = { name: "PDF-Editor", version: "1.0.1", created: "2026-11-13" };
 const A4 = [595.28, 841.89];
 const SUBSTITUTE = { sans: "DejaVu Sans", serif: "DejaVu Serif", mono: "DejaVu Sans Mono" };
 const ANNOT = { SQUARE: 5, HIGHLIGHT: 9, INK: 15 };

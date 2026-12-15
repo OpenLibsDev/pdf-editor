@@ -1,6 +1,6 @@
 {
   "name": "@openlibsdev/pdf-editor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "PDF editing on PDFium (WebAssembly): change text in place keeping the layout, add text, pictures, highlights and drawings, hide fragments, rotate, delete, reorder and merge pages.",
   "type": "module",
   "main": "./src/pdf-editor.js",

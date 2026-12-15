@@ -1,4 +1,4 @@
-// Type definitions for @openlibsdev/pdf-editor 1.0.0
+// Type definitions for @openlibsdev/pdf-editor 1.0.1
 // Generated from the library's own exports by tools/build_repos.py. Documentation: https://openlibs.dev/en/lib/pdf-editor/
 /** await PdfEditor.open(bytes) */
 export interface PdfEditorInstance {
