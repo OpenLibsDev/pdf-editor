@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Első lépések",
+   "Nyisson meg egy PDF-et (vagy kezdjen egy új üreset) az eszköztár „Importálás” gombjával. Az oldal jobb oldalon van (telefonon felül), az eszközök bal oldalon (telefonon alul). Minden a böngészőben fut: a fájl sehova sem töltődik fel."
+  ],
+  [
+   "Szöveg szerkesztése",
+   "A „Szöveg szerkesztése” eszköznél az oldal bekezdései keretet kapnak. Kattintson egyre, írja át a szöveget közvetlenül az oldalon, majd kattintson a mezőn kívülre az alkalmazáshoz (Esc: mégse, Ctrl+Enter: alkalmaz). A régi szöveg valóban kikerül a fájlból, és az új a helyére íródik; a bekezdés oszlopában tördelődik, az alatta lévő tartalom pedig lejjebb vagy feljebb kerül."
+  ],
+  [
+   "Betűtípusok és stílus",
+   "Ha a „Dokumentum megjelenésének megtartása” be van kapcsolva, a szerkesztett szöveg a bekezdés betűtípusában marad, ha abban minden beírt betű megvan; különben a legközelebbi szabad betűtípus kerül használatba (talpatlan, talpas vagy fix szélességű, a félkövér és dőlt megtartásával). Csak az új méret vagy szín érvényesül. Kapcsolja ki, ha a „Szöveg és betűtípus” betűtípusát, méretét, félkövér, dőlt, aláhúzott beállítását és színét szeretné használni."
+  ],
+  [
+   "Szöveg hozzáadása",
+   "Válassza a „Szöveg hozzáadása” eszközt, kattintson oda, ahol a szövegnek kezdődnie kell, és írjon; a „Szöveg és betűtípus” beállításai érvényesek. Csak a PDF-be beágyazható betűtípusok szerepelnek: Zakon Text, DejaVu Sans, Serif és Mono, valamint bármely feltöltött TTF vagy OTF betűtípus."
+  ],
+  [
+   "Rajzolás és kiemelés",
+   "A „Rajzolás” szabadkézi vonalat ad a választott színnel és vastagsággal. A „Kiemelés” megjelöli azokat a szövegsorokat, amelyeken áthúzza (üres helyen színes téglalapot ad). Mindkettő megjegyzés: más PDF-programok megjelenítik, szerkesztik és nyomtatják őket."
+  ],
+  [
+   "Végleges eltüntetés",
+   "Az „Eltüntetés” a kijelölt terület alatti szöveget, képeket és rajzokat magából a fájlból törli: nem másolhatók, nem kereshetők és nem állíthatók vissza. Kapcsolja be a fekete téglalapot az ilyen helyek jelöléséhez."
+  ],
+  [
+   "Képek",
+   "Válassza a „Kép” eszközt, jelöljön ki egy PNG- vagy JPEG-fájlt, majd húzzon egy téglalapot az oldalon: a kép arányait megtartva kerül bele."
+  ],
+  [
+   "Oldalak",
+   "A bélyegképek minden oldalt mutatnak; kattintásra megnyílik az oldal. A fölöttük lévő gombok elforgatják az oldalt, előrébb vagy hátrébb viszik, üres oldalt szúrnak be utána, megkettőzik, egy másik PDF oldalait a végére fűzik, vagy törlik. Az oldal alatt vannak a lapozónyilak és a nagyítás."
+  ],
+  [
+   "Vízjel",
+   "A „Vízjel” kártyán nyomja meg: „Kép kiválasztása”, válassza ki a helyet, a méretet és az átlátszatlanságot, majd: „Rátétel az oldalakra”. A „A tartalom alatt (háttérként)” a képet a szöveg alá teszi, háttérként; a „Teljes oldal” az egész lapot fedi. „Minden oldalon” nélkül csak az aktuális lapra kerül. Ide egy másik alkalmazásból küldött kép is érkezhet."
+  ],
+  [
+   "Mentés, visszavonás és napló",
+   "Az „Exportálás” ablakban töltse le a szerkesztett PDF-et vagy az aktuális oldalt PNG-képként. A Visszavonás és az Újra minden változtatásra működik, a munka pedig a böngészőben marad: az Importálás „Nem mentett munka visszaállítása” gombja visszahozza. A Ctrl+Z / Ctrl+Y visszavon és újra végrehajt, a Ctrl+S megnyitja az exportálást, a PageUp / PageDown lapoz; a napló a műveleteket és hibákat mutatja."
+  ]
+ ]
+}

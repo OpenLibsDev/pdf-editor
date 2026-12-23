@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Erste Schritte",
+   "Öffnen Sie ein PDF (oder beginnen Sie ein neues leeres) unter „Import“ in der Werkzeugleiste. Die Seite ist rechts (auf dem Handy oben), die Werkzeuge links (auf dem Handy unten). Alles läuft in Ihrem Browser: Die Datei wird nirgendwohin hochgeladen."
+  ],
+  [
+   "Text bearbeiten",
+   "Bei „Text bearbeiten“ sind die Absätze der Seite umrandet. Klicken Sie auf einen, ändern Sie den Text direkt auf der Seite und klicken Sie dann außerhalb des Felds, um ihn zu übernehmen (Esc bricht ab, Strg+Enter übernimmt). Der alte Text wird wirklich aus der Datei entfernt und der neue an seine Stelle geschrieben; er bricht in der Spalte des Absatzes um, und was darunter steht, rückt nach unten oder oben."
+  ],
+  [
+   "Schriften und Gestaltung",
+   "Ist „Aussehen des Dokuments beibehalten“ an, bleibt der bearbeitete Text in der Schrift des Absatzes, wenn diese alle getippten Buchstaben enthält; sonst wird die ähnlichste freie Schrift verwendet (serifenlos, mit Serifen oder dicktengleich, fett und kursiv bleiben erhalten). Nur eine neue Größe oder Farbe wird angewendet. Schalten Sie es aus, um Schrift, Größe, fett, kursiv, Unterstreichung und Farbe aus „Text und Schrift“ zu verwenden."
+  ],
+  [
+   "Text hinzufügen",
+   "Wählen Sie „Text hinzufügen“, klicken Sie dorthin, wo der Text beginnen soll, und tippen Sie; es gelten die Einstellungen von „Text und Schrift“. Aufgeführt sind nur Schriften, die sich in ein PDF einbetten lassen: Zakon Text, DejaVu Sans, Serif und Mono sowie jede hochgeladene TTF- oder OTF-Schrift."
+  ],
+  [
+   "Zeichnen und Markieren",
+   "„Zeichnen“ fügt eine Freihandlinie in der gewählten Farbe und Breite hinzu. „Markieren“ hebt die Textzeilen hervor, über die Sie ziehen (auf leerer Fläche entsteht ein farbiges Rechteck). Beides sind Anmerkungen: Andere PDF-Programme zeigen, bearbeiten und drucken sie."
+  ],
+  [
+   "Endgültig schwärzen",
+   "„Schwärzen“ entfernt Text, Bilder und Zeichnungen unter dem aufgezogenen Bereich aus der Datei selbst: Sie lassen sich weder kopieren noch suchen oder wiederherstellen. Schalten Sie das schwarze Rechteck ein, um solche Stellen zu kennzeichnen."
+  ],
+  [
+   "Bilder",
+   "Wählen Sie „Bild“, nehmen Sie eine PNG- oder JPEG-Datei und ziehen Sie dann ein Rechteck auf der Seite auf: Das Bild wird mit erhaltenem Seitenverhältnis hineingesetzt."
+  ],
+  [
+   "Seiten",
+   "Die Miniaturen zeigen alle Seiten; ein Klick öffnet die Seite. Die Schaltflächen darüber drehen die Seite, verschieben sie nach vorn oder hinten, fügen danach eine leere Seite ein, duplizieren sie, hängen die Seiten eines anderen PDFs an oder löschen sie. Unter der Seite liegen Seitenpfeile und Zoom."
+  ],
+  [
+   "Wasserzeichen",
+   "Drücken Sie in der Karte „Wasserzeichen“ „Bild wählen“, wählen Sie Position, Größe und Deckkraft, dann „Auf die Seiten setzen“. „Unter dem Inhalt (als Hintergrund)“ legt das Bild unter den Text, als Hintergrund; „Ganze Seite“ bedeckt die Seite. Ohne „Auf jeder Seite“ kommt es nur auf die aktuelle Seite. Auch ein Bild aus einer anderen App kann hierher gehen."
+  ],
+  [
+   "Speichern, Rückgängig und Protokoll",
+   "Unter „Export“ laden Sie das bearbeitete PDF oder die aktuelle Seite als PNG-Bild herunter. Rückgängig und Wiederholen gelten für jede Änderung, und Ihre Arbeit bleibt im Browser: „Nicht gespeicherte Arbeit wiederherstellen“ unter Import holt sie zurück. Strg+Z / Strg+Y machen rückgängig und wiederholen, Strg+S öffnet den Export, Bild↑ / Bild↓ wechseln die Seite; das Protokoll listet Aktionen und Fehler."
+  ]
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Primers passos",
+   "Obriu un PDF (o comenceu-ne un de nou buit) a «Importa» de la barra d'eines. La pàgina és a la dreta (a dalt al mòbil) i les eines a l'esquerra (a baix al mòbil). Tot funciona al navegador: el fitxer no es puja enlloc."
+  ],
+  [
+   "Editar text",
+   "Amb «Edita el text», els paràgrafs de la pàgina queden emmarcats. Feu clic en un, canvieu el text directament a la pàgina i feu clic fora del quadre per aplicar-lo (Esc cancel·la, Ctrl+Retorn aplica). El text antic es treu de debò del fitxer i el nou s'escriu al seu lloc; s'ajusta a la columna del paràgraf i el que hi ha a sota baixa o puja."
+  ],
+  [
+   "Tipus de lletra i estil",
+   "Amb «Mantén l'aspecte del document» activat, el text editat es queda amb el tipus de lletra del paràgraf si té totes les lletres escrites; si no, es fa servir el tipus de lletra lliure més semblant (sense serif, amb serif o monoespaiat, amb negreta i cursiva). Només s'apliquen una mida o un color nous. Desactiveu-lo per fer servir el tipus de lletra, la mida, la negreta, la cursiva, el subratllat i el color de «Text i tipus de lletra»."
+  ],
+  [
+   "Afegir text",
+   "Trieu «Afegeix text», feu clic on ha de començar el text i escriviu; s'apliquen els ajustos de «Text i tipus de lletra». Només hi surten els tipus de lletra que es poden incrustar en un PDF: Zakon Text, DejaVu Sans, Serif i Mono, i qualsevol tipus de lletra TTF o OTF que pugeu."
+  ],
+  [
+   "Dibuixar i ressaltar",
+   "«Dibuixa» afegeix una línia a mà alçada del color i gruix triats. «Ressalta» marca les línies de text per on arrossegueu (en un espai buit, un rectangle de color). Totes dues són anotacions: altres programes de PDF les mostren, editen i imprimeixen."
+  ],
+  [
+   "Amagar per sempre",
+   "«Amaga» elimina del mateix fitxer el text, les imatges i els dibuixos sota la zona arrossegada: no es poden copiar, cercar ni recuperar. Activeu el rectangle negre per marcar aquests llocs."
+  ],
+  [
+   "Imatges",
+   "Trieu «Imatge», seleccioneu un fitxer PNG o JPEG i arrossegueu un rectangle a la pàgina: la imatge s'hi col·loca mantenint les proporcions."
+  ],
+  [
+   "Pàgines",
+   "Les miniatures mostren totes les pàgines; un clic obre la pàgina. Els botons de sobre giren la pàgina, la mouen abans o després, n'insereixen una en blanc després, la dupliquen, afegeixen al final les pàgines d'un altre PDF o l'eliminen. Sota la pàgina hi ha les fletxes de pàgina i el zoom."
+  ],
+  [
+   "Marca d’aigua",
+   "A la targeta «Marca d’aigua» premeu «Tria una imatge», trieu la posició, la mida i l’opacitat i després «Posa-la a les pàgines». «Sota el contingut (com a fons)» posa la imatge sota el text, com a fons; «Pàgina sencera» cobreix la pàgina. Sense «A totes les pàgines» només va a la pàgina actual. També hi pot arribar una imatge enviada des d’una altra aplicació."
+  ],
+  [
+   "Desar, desfer i registre",
+   "A «Exporta» descarregueu el PDF editat o la pàgina actual com a imatge PNG. Desfés i Refés funcionen per a cada canvi, i la feina es guarda al navegador: «Restaura la feina no desada» a Importa la recupera. Ctrl+Z / Ctrl+Y desfan i refan, Ctrl+S obre l'exportació, Re Pàg / Av Pàg canvien de pàgina; el registre mostra accions i errors."
+  ]
+ ]
+}

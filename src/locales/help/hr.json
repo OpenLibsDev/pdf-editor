@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Prvi koraci",
+   "Otvorite PDF (ili počnite novi prazni) u „Uvozu“ na alatnoj traci. Stranica je desno (na mobitelu gore), alati lijevo (na mobitelu dolje). Sve radi u vašem pregledniku: datoteka se nikamo ne šalje."
+  ],
+  [
+   "Uređivanje teksta",
+   "S alatom „Uredi tekst“ odlomci stranice su uokvireni. Kliknite odlomak, promijenite tekst izravno na stranici, a zatim kliknite izvan okvira da biste primijenili (Esc odustaje, Ctrl+Enter primjenjuje). Stari tekst zaista se uklanja iz datoteke, a novi se upisuje na njegovo mjesto; prelama se u stupcu odlomka, a ono ispod pomiče se dolje ili gore."
+  ],
+  [
+   "Fontovi i stil",
+   "Uz uključeno „Zadrži izgled dokumenta“ uređeni tekst ostaje u fontu odlomka kad taj font ima sva upisana slova; inače se koristi najbliži slobodni font (bez serifa, sa serifima ili jednake širine, uz zadržavanje podebljanog i kurziva). Primjenjuje se samo nova veličina ili boja. Isključite ga da biste koristili font, veličinu, podebljano, kurziv, podcrtano i boju iz „Teksta i fonta“."
+  ],
+  [
+   "Dodavanje teksta",
+   "Odaberite „Dodaj tekst“, kliknite gdje tekst treba početi i pišite; vrijede postavke „Teksta i fonta“. Na popisu su samo fontovi koji se mogu ugraditi u PDF: Zakon Text, DejaVu Sans, Serif i Mono te bilo koji učitani TTF ili OTF font."
+  ],
+  [
+   "Crtanje i isticanje",
+   "„Crtaj“ dodaje prostoručnu crtu odabrane boje i debljine. „Istakni“ označava retke teksta preko kojih povučete (na praznom mjestu – obojeni pravokutnik). Oboje su bilješke: drugi PDF programi ih prikazuju, uređuju i ispisuju."
+  ],
+  [
+   "Trajno skrivanje",
+   "„Sakrij zauvijek“ uklanja iz same datoteke tekst, slike i crteže ispod povučenog područja: ne mogu se kopirati, pretražiti ni vratiti. Uključite crni pravokutnik da biste označili takva mjesta."
+  ],
+  [
+   "Slike",
+   "Odaberite „Slika“, izaberite datoteku PNG ili JPEG, a zatim povucite pravokutnik na stranici: slika se u njega smješta uz zadržane omjere."
+  ],
+  [
+   "Stranice",
+   "Minijature prikazuju sve stranice; klik otvara stranicu. Gumbi iznad njih okreću stranicu, pomiču je ranije ili kasnije, umeću praznu stranicu iza nje, dupliciraju je, dodaju na kraj stranice drugog PDF-a ili je brišu. Ispod stranice su strelice stranica i zumiranje."
+  ],
+  [
+   "Vodeni žig",
+   "U kartici „Vodeni žig” pritisnite „Odaberi sliku”, odaberite položaj, veličinu i neprozirnost, zatim „Stavi na stranice”. „Ispod sadržaja (kao pozadina)” stavlja sliku ispod teksta, kao pozadinu; „Cijela stranica” prekriva stranicu. Bez „Na svakoj stranici” ide samo na trenutačnu stranicu. Ovamo može stići i slika poslana iz druge aplikacije."
+  ],
+  [
+   "Spremanje, poništavanje i dnevnik",
+   "U „Izvozu“ preuzmite uređeni PDF ili trenutačnu stranicu kao PNG sliku. Poništi i Ponovi rade za svaku promjenu, a rad se čuva u pregledniku: „Vrati nespremljeni rad“ u Uvozu vraća ga. Ctrl+Z / Ctrl+Y poništavaju i ponavljaju, Ctrl+S otvara izvoz, PageUp / PageDown mijenjaju stranicu; dnevnik prikazuje radnje i pogreške."
+  ]
+ ]
+}

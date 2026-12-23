@@ -1,0 +1,20 @@
+/* pdf-editor — only what Bootstrap has no class for. */
+/* the page and the drawing layer above it: pointer events stay with the layer */
+.pe-stage { touch-action: none; line-height: 0; }
+.pe-stage canvas { touch-action: none; }
+/* the text box that edits a paragraph right on the page */
+.pe-edit {
+  z-index: 5; padding: 1px 2px; line-height: 1.2; border: 2px solid var(--bs-primary); background: #fff; color: #000;
+  resize: none; overflow: hidden; white-space: pre-wrap; overflow-wrap: break-word; box-sizing: border-box; font-family: sans-serif;
+}
+.pe-edit.pe-new { border-color: var(--bs-success); }
+.pe-thumb img { max-height: 110px; max-width: 90px; }
+.pe-thumb.active { border-color: var(--bs-primary); box-shadow: 0 0 0 .15rem var(--bs-primary); }
+.pe-thumb-img { width: 40px; height: 40px; object-fit: contain; border-radius: .25rem; background: var(--bs-secondary-bg); }
+
+/* the tools, two in a row: on a phone the picture over the name, so that a long name fits ("Зображення", "Hervorheben") */
+@media (max-width:575.98px){
+  .pe-tool{flex-direction:column;justify-content:center;text-align:center!important;row-gap:.25rem;--bs-btn-padding-x:.5rem}
+  .pe-tool>.bi{margin:0!important}
+  .pe-tool>span{font-size:.875rem;max-width:100%;hyphens:auto}
+}

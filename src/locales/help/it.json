@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Per iniziare",
+   "Aprite un PDF (o iniziatene uno nuovo vuoto) in «Importa» nella barra degli strumenti. La pagina è a destra (in alto sul telefono), gli strumenti a sinistra (in basso sul telefono). Tutto avviene nel browser: il file non viene caricato da nessuna parte."
+  ],
+  [
+   "Modificare il testo",
+   "Con «Modifica testo» i paragrafi della pagina sono incorniciati. Fate clic su uno, cambiate il testo direttamente sulla pagina, poi fate clic fuori dal riquadro per applicarlo (Esc annulla, Ctrl+Invio applica). Il vecchio testo viene davvero tolto dal file e il nuovo scritto al suo posto; va a capo nella colonna del paragrafo e ciò che sta sotto scende o sale."
+  ],
+  [
+   "Caratteri e stile",
+   "Con «Mantieni l'aspetto del documento» attivo, il testo modificato resta nel carattere del paragrafo se questo ha tutte le lettere digitate; altrimenti si usa il carattere libero più simile (senza grazie, con grazie o monospaziato, mantenendo grassetto e corsivo). Si applicano solo una nuova dimensione o un nuovo colore. Disattivatelo per usare carattere, dimensione, grassetto, corsivo, sottolineato e colore di «Testo e carattere»."
+  ],
+  [
+   "Aggiungere testo",
+   "Scegliete «Aggiungi testo», fate clic dove deve iniziare il testo e scrivete; valgono le impostazioni di «Testo e carattere». Sono elencati solo i caratteri incorporabili in un PDF: Zakon Text, DejaVu Sans, Serif e Mono e qualsiasi carattere TTF o OTF che caricate."
+  ],
+  [
+   "Disegnare ed evidenziare",
+   "«Disegna» aggiunge una linea a mano libera del colore e spessore scelti. «Evidenzia» segna le righe di testo su cui trascinate (su uno spazio vuoto, un rettangolo colorato). Sono annotazioni: gli altri programmi PDF le mostrano, modificano e stampano."
+  ],
+  [
+   "Nascondere per sempre",
+   "«Nascondi» elimina dal file stesso testo, immagini e disegni sotto l'area trascinata: non si possono copiare, cercare né recuperare. Attivate il rettangolo nero per segnare questi punti."
+  ],
+  [
+   "Immagini",
+   "Scegliete «Immagine», selezionate un file PNG o JPEG, poi trascinate un rettangolo sulla pagina: l'immagine vi viene inserita mantenendo le proporzioni."
+  ],
+  [
+   "Pagine",
+   "Le miniature mostrano tutte le pagine; un clic apre la pagina. I pulsanti sopra ruotano la pagina, la spostano prima o dopo, inseriscono dopo di essa una pagina vuota, la duplicano, aggiungono in fondo le pagine di un altro PDF o la eliminano. Sotto la pagina ci sono le frecce di pagina e lo zoom."
+  ],
+  [
+   "Filigrana",
+   "Nella scheda «Filigrana» premete «Scegli un’immagine», scegliete posizione, dimensione e opacità, poi «Applica alle pagine». «Sotto il contenuto (come sfondo)» mette l’immagine sotto il testo, come sfondo; «Pagina intera» copre la pagina. Senza «Su ogni pagina» va solo sulla pagina corrente. Qui può arrivare anche un’immagine inviata da un’altra app."
+  ],
+  [
+   "Salvataggio, annulla e registro",
+   "In «Esporta» scaricate il PDF modificato o la pagina corrente come immagine PNG. Annulla e Ripeti valgono per ogni modifica, e il lavoro resta nel browser: «Ripristina il lavoro non salvato» in Importa lo recupera. Ctrl+Z / Ctrl+Y annullano e ripetono, Ctrl+S apre l'esportazione, Pag↑ / Pag↓ cambiano pagina; il registro elenca azioni ed errori."
+  ]
+ ]
+}

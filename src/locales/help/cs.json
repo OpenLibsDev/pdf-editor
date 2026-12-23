@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Začínáme",
+   "Otevřete PDF (nebo začněte nový prázdný) v „Importu“ na panelu nástrojů. Stránka je vpravo (na telefonu nahoře), nástroje vlevo (na telefonu dole). Vše běží ve vašem prohlížeči: soubor se nikam nenahrává."
+  ],
+  [
+   "Úprava textu",
+   "S nástrojem „Upravit text“ jsou odstavce stránky orámované. Klepněte na odstavec, změňte text přímo na stránce a pak klepněte mimo pole, abyste změnu použili (Esc zruší, Ctrl+Enter použije). Starý text se ze souboru opravdu odstraní a nový se zapíše na jeho místo; zalamuje se ve sloupci odstavce a to, co je pod ním, se posune dolů nebo nahoru."
+  ],
+  [
+   "Písma a vzhled",
+   "Se zapnutým „Zachovat vzhled dokumentu“ zůstane upravený text v písmu odstavce, pokud obsahuje všechna napsaná písmena; jinak se použije nejbližší volné písmo (bezpatkové, patkové nebo neproporcionální, se zachováním tučného a kurzívy). Použije se jen nová velikost nebo barva. Vypněte ho, chcete-li použít písmo, velikost, tučné, kurzívu, podtržení a barvu z „Textu a písma“."
+  ],
+  [
+   "Přidání textu",
+   "Zvolte „Přidat text“, klepněte tam, kde má text začínat, a pište; platí nastavení „Textu a písma“. V seznamu jsou jen písma, která lze vložit do PDF: Zakon Text, DejaVu Sans, Serif a Mono a jakékoli nahrané písmo TTF nebo OTF."
+  ],
+  [
+   "Kreslení a zvýrazňování",
+   "„Kreslit“ přidá čáru od ruky ve zvolené barvě a šířce. „Zvýraznit“ označí řádky textu, přes které táhnete (na prázdném místě barevný obdélník). Obojí jsou anotace: jiné programy PDF je zobrazují, upravují a tisknou."
+  ],
+  [
+   "Trvalé skrytí",
+   "„Skrýt navždy“ odstraní ze samotného souboru text, obrázky a kresby pod vybranou oblastí: nelze je zkopírovat, vyhledat ani obnovit. Zapněte černý obdélník, chcete-li taková místa označit."
+  ],
+  [
+   "Obrázky",
+   "Zvolte „Obrázek“, vyberte soubor PNG nebo JPEG a pak táhněte obdélník na stránce: obrázek se do něj vloží se zachovanými proporcemi."
+  ],
+  [
+   "Stránky",
+   "Miniatury ukazují všechny stránky; klepnutím stránku otevřete. Tlačítka nad nimi stránku otočí, posunou dříve nebo později, vloží za ni prázdnou stránku, zduplikují ji, přidají na konec stránky jiného PDF nebo ji smažou. Pod stránkou jsou šipky stránek a lupa."
+  ],
+  [
+   "Vodoznak",
+   "V kartě „Vodoznak“ stiskněte „Vybrat obrázek“, zvolte umístění, velikost a krytí, pak „Umístit na stránky“. „Pod obsahem (jako pozadí)“ dá obrázek pod text, jako pozadí; „Celá stránka“ pokryje stránku. Bez „Na každé stránce“ se dá jen na aktuální stránku. Sem může přijít i obrázek poslaný z jiné aplikace."
+  ],
+  [
+   "Uložení, zpět a deník",
+   "V „Exportu“ stáhněte upravené PDF nebo aktuální stránku jako obrázek PNG. Zpět a Znovu fungují pro každou změnu a práce se uchovává v prohlížeči: „Obnovit neuloženou práci“ v Importu ji vrátí. Ctrl+Z / Ctrl+Y vrací a opakuje, Ctrl+S otevře export, PageUp / PageDown mění stránku; deník ukazuje akce a chyby."
+  ]
+ ]
+}

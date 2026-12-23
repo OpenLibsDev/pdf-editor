@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Memulai",
+   "Buka PDF (atau mulai dokumen kosong baru) di “Impor” pada bilah alat. Halaman ada di kanan (di atas pada ponsel), alat di kiri (di bawah pada ponsel). Semua berjalan di browser Anda: file tidak diunggah ke mana pun."
+  ],
+  [
+   "Menyunting teks",
+   "Saat “Sunting teks” dipilih, paragraf di halaman diberi bingkai. Klik salah satunya, ubah teks langsung di halaman, lalu klik di luar kotak untuk menerapkannya (Esc membatalkan, Ctrl+Enter menerapkan). Teks lama benar-benar dihapus dari file dan teks baru ditulis di tempatnya; teks dibungkus menurut kolom paragraf, dan isi di bawahnya bergeser turun atau naik."
+  ],
+  [
+   "Font dan gaya",
+   "Saat “Pertahankan tampilan dokumen” aktif, teks yang disunting tetap memakai font paragraf jika font itu punya semua huruf yang Anda ketik; jika tidak, dipakai font gratis yang paling mirip (sans, serif, atau monospace, tebal dan miring tetap). Hanya ukuran atau warna baru yang diterapkan. Matikan untuk memakai font, ukuran, tebal, miring, garis bawah, dan warna dari “Teks dan font”."
+  ],
+  [
+   "Menambah teks",
+   "Pilih “Tambah teks”, klik di tempat teks harus dimulai, lalu ketik; pengaturan “Teks dan font” dipakai. Hanya font yang bisa disematkan ke PDF yang tercantum: Zakon Text, DejaVu Sans, Serif, dan Mono, serta font TTF atau OTF apa pun yang Anda unggah."
+  ],
+  [
+   "Menggambar dan menyorot",
+   "“Gambar” menambahkan garis tangan bebas dengan warna dan tebal yang dipilih. “Sorot” menandai baris teks yang Anda seret (di ruang kosong, kotak berwarna). Keduanya anotasi: program PDF lain menampilkan, menyunting, dan mencetaknya."
+  ],
+  [
+   "Menyembunyikan selamanya",
+   "“Sembunyikan selamanya” menghapus teks, gambar, dan coretan di bawah area yang diseret dari file itu sendiri: tidak bisa disalin, dicari, atau dipulihkan. Aktifkan kotak hitam untuk menandai tempat-tempat itu."
+  ],
+  [
+   "Gambar",
+   "Pilih “Gambar”, pilih file PNG atau JPEG, lalu seret persegi panjang di halaman: gambar ditaruh di dalamnya dengan proporsi tetap."
+  ],
+  [
+   "Halaman",
+   "Miniatur menampilkan semua halaman; klik salah satunya untuk membukanya. Tombol di atasnya memutar halaman, memindahkannya lebih awal atau lebih akhir, menyisipkan halaman kosong sesudahnya, menggandakannya, menambahkan halaman PDF lain di akhir, atau menghapusnya. Di bawah halaman ada panah halaman dan zoom."
+  ],
+  [
+   "Tanda air",
+   "Di kartu “Tanda air” tekan “Pilih gambar”, pilih posisi, ukuran, dan opasitas, lalu “Pasang di halaman”. “Di bawah isi (sebagai latar)” menaruh gambar di bawah teks, sebagai latar; “Seluruh halaman” menutupi halaman. Tanpa “Di setiap halaman” hanya dipasang di halaman saat ini. Gambar yang dikirim dari aplikasi lain juga bisa masuk ke sini."
+  ],
+  [
+   "Menyimpan, urungkan, dan jurnal",
+   "Di “Ekspor” unduh PDF yang disunting atau halaman saat ini sebagai gambar PNG. Urungkan dan Ulangi berlaku untuk setiap perubahan, dan pekerjaan Anda disimpan di browser: “Pulihkan pekerjaan yang belum disimpan” di Impor mengembalikannya. Ctrl+Z / Ctrl+Y mengurungkan dan mengulangi, Ctrl+S membuka ekspor, PageUp / PageDown mengganti halaman; jurnal menampilkan tindakan dan kesalahan."
+  ]
+ ]
+}

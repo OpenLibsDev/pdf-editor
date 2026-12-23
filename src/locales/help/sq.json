@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Hapat e parë",
+   "Hapni një PDF (ose filloni një të ri bosh) te „Importo“ në shiritin e veglave. Faqja është djathtas (në telefon lart), veglat majtas (në telefon poshtë). Gjithçka punon në shfletuesin tuaj: skedari nuk ngarkohet askund."
+  ],
+  [
+   "Redaktimi i tekstit",
+   "Me „Redakto tekstin“ paragrafët e faqes shfaqen të kornizuar. Klikoni njërin, ndryshoni tekstin drejtpërdrejt në faqe, pastaj klikoni jashtë kutisë për ta zbatuar (Esc anulon, Ctrl+Enter zbaton). Teksti i vjetër hiqet vërtet nga skedari dhe i riu shkruhet në vendin e tij; thyhet sipas kolonës së paragrafit dhe ajo që është poshtë zbret ose ngjitet."
+  ],
+  [
+   "Shkronjat dhe stili",
+   "Me „Ruaj pamjen e dokumentit“ aktiv, teksti i redaktuar mbetet në shkronjat e paragrafit kur ato kanë të gjitha germat e shkruara; përndryshe përdoret shkronja e lirë më e afërt (pa këmbëza, me këmbëza ose me gjerësi fikse, duke ruajtur të trashat dhe të pjerrëtat). Zbatohet vetëm një madhësi ose ngjyrë e re. Çaktivizojeni për të përdorur shkronjat, madhësinë, të trashat, të pjerrëtat, nënvizimin dhe ngjyrën nga „Teksti dhe shkronjat“."
+  ],
+  [
+   "Shtimi i tekstit",
+   "Zgjidhni „Shto tekst“, klikoni ku duhet të fillojë teksti dhe shkruani; përdoren cilësimet e „Tekstit dhe shkronjave“. Në listë janë vetëm shkronjat që mund të futen në një PDF: Zakon Text, DejaVu Sans, Serif dhe Mono, si dhe çdo shkronjë TTF ose OTF që ngarkoni."
+  ],
+  [
+   "Vizatimi dhe theksimi",
+   "„Vizato“ shton një vijë me dorë të lirë me ngjyrën dhe trashësinë e zgjedhur. „Thekso“ shënon rreshtat e tekstit mbi të cilët tërhiqni (në hapësirë bosh, një drejtkëndësh me ngjyrë). Të dyja janë shënime: programet e tjera PDF i shfaqin, i redaktojnë dhe i shtypin."
+  ],
+  [
+   "Fshehja përgjithmonë",
+   "„Fshih përgjithmonë“ heq nga vetë skedari tekstin, figurat dhe vizatimet nën zonën e tërhequr: nuk mund të kopjohen, të kërkohen apo të rikthehen. Aktivizoni drejtkëndëshin e zi për të shënuar këto vende."
+  ],
+  [
+   "Figurat",
+   "Zgjidhni „Figurë“, zgjidhni një skedar PNG ose JPEG, pastaj tërhiqni një drejtkëndësh në faqe: figura vendoset aty duke ruajtur përpjesëtimet."
+  ],
+  [
+   "Faqet",
+   "Miniaturat tregojnë të gjitha faqet; një klikim hap faqen. Butonat sipër tyre e rrotullojnë faqen, e zhvendosin më herët ose më vonë, futin pas saj një faqe bosh, e dyfishojnë, shtojnë në fund faqet e një PDF-je tjetër ose e fshijnë. Poshtë faqes janë shigjetat e faqeve dhe zmadhimi."
+  ],
+  [
+   "Filigran",
+   "Te karta «Filigran» shtypni «Zgjidh një figurë», zgjidhni pozicionin, madhësinë dhe patejdukshmërinë, pastaj «Vendos në faqe». «Nën përmbajtjen (si sfond)» e vë foton nën tekst, si sfond; «Faqja e plotë» mbulon faqen. Pa «Në çdo faqe» vihet vetëm në faqen aktuale. Këtu mund të vijë edhe një foto e dërguar nga një aplikacion tjetër."
+  ],
+  [
+   "Ruajtja, zhbërja dhe ditari",
+   "Te „Eksporto“ shkarkoni PDF-në e redaktuar ose faqen aktuale si figurë PNG. Zhbëj dhe Ribëj punojnë për çdo ndryshim, dhe puna ruhet në shfletues: „Rikthe punën e paruajtur“ te Importo e kthen. Ctrl+Z / Ctrl+Y zhbëjnë dhe ribëjnë, Ctrl+S hap eksportin, PageUp / PageDown ndërrojnë faqen; ditari tregon veprimet dhe gabimet."
+  ]
+ ]
+}

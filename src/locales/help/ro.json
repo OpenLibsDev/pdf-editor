@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Primii pași",
+   "Deschideți un PDF (sau începeți unul nou gol) din „Importă” în bara de instrumente. Pagina este în dreapta (sus pe telefon), instrumentele în stânga (jos pe telefon). Totul funcționează în browser: fișierul nu este încărcat nicăieri."
+  ],
+  [
+   "Editarea textului",
+   "Cu „Editează textul” ales, paragrafele paginii sunt încadrate. Faceți clic pe unul, schimbați textul direct pe pagină, apoi faceți clic în afara casetei pentru a-l aplica (Esc anulează, Ctrl+Enter aplică). Textul vechi este scos cu adevărat din fișier, iar cel nou este scris în locul lui; se rupe pe coloana paragrafului, iar ce este dedesubt coboară sau urcă."
+  ],
+  [
+   "Fonturi și stil",
+   "Cu „Păstrează aspectul documentului” activat, textul editat rămâne în fontul paragrafului când acesta are toate literele tastate; altfel se folosește cel mai apropiat font liber (fără serife, cu serife sau monospațiat, păstrând aldinele și cursivele). Se aplică doar o nouă mărime sau culoare. Dezactivați-l pentru a folosi fontul, mărimea, aldinele, cursivele, sublinierea și culoarea din „Text și font”."
+  ],
+  [
+   "Adăugarea textului",
+   "Alegeți „Adaugă text”, faceți clic unde trebuie să înceapă textul și tastați; se folosesc setările din „Text și font”. Apar doar fonturile care pot fi încorporate într-un PDF: Zakon Text, DejaVu Sans, Serif și Mono și orice font TTF sau OTF încărcat."
+  ],
+  [
+   "Desen și evidențiere",
+   "„Desenează” adaugă o linie trasată de mână în culoarea și grosimea alese. „Evidențiază” marchează rândurile de text peste care trageți (pe un spațiu gol, un dreptunghi colorat). Ambele sunt adnotări: alte programe PDF le afișează, le editează și le tipăresc."
+  ],
+  [
+   "Ascundere definitivă",
+   "„Ascunde definitiv” elimină din fișierul însuși textul, imaginile și desenele de sub zona trasă: nu pot fi copiate, căutate sau recuperate. Activați dreptunghiul negru pentru a marca aceste locuri."
+  ],
+  [
+   "Imagini",
+   "Alegeți „Imagine”, selectați un fișier PNG sau JPEG, apoi trageți un dreptunghi pe pagină: imaginea este pusă în el păstrându-și proporțiile."
+  ],
+  [
+   "Pagini",
+   "Miniaturile arată toate paginile; un clic deschide pagina. Butoanele de deasupra rotesc pagina, o mută mai devreme sau mai târziu, inserează după ea o pagină goală, o dublează, adaugă la sfârșit paginile altui PDF sau o șterg. Sub pagină sunt săgețile de pagină și zoomul."
+  ],
+  [
+   "Filigran",
+   "În cardul „Filigran” apăsați „Alege o imagine”, alegeți poziția, mărimea și opacitatea, apoi „Pune pe pagini”. „Sub conținut (ca fundal)” pune imaginea sub text, ca fundal; „Toată pagina” acoperă pagina. Fără „Pe fiecare pagină” se pune doar pe pagina curentă. Aici poate ajunge și o imagine trimisă din altă aplicație."
+  ],
+  [
+   "Salvare, anulare și jurnal",
+   "În „Exportă” descărcați PDF-ul editat sau pagina curentă ca imagine PNG. Anulează și Refă funcționează pentru orice modificare, iar lucrul este păstrat în browser: „Restaurează lucrul nesalvat” din Import îl readuce. Ctrl+Z / Ctrl+Y anulează și refac, Ctrl+S deschide exportul, PageUp / PageDown schimbă pagina; jurnalul arată acțiunile și erorile."
+  ]
+ ]
+}

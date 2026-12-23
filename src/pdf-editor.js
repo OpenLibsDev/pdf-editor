@@ -5,8 +5,8 @@
  * storage, no external URLs. Bare specifiers from the page's import map:
  *   "@embedpdf/pdfium"              the engine (ES module)
  *   "@embedpdf/pdfium/pdfium.wasm"  its WebAssembly binary
- *   "@openlibsdev/font-forge"                    fonts (families, bold / italic cuts, uploads)
- *   "@openlibsdev/image-forge"                   ImageMagick's named colors for the color fields
+ *   "font-forge"                    fonts (families, bold / italic cuts, uploads)
+ *   "image-forge"                   ImageMagick's named colors for the color fields
  *
  * Editing is real, object by object, the way a professional editor works:
  * the text objects of a page are grouped into lines and paragraphs; editing a
@@ -41,7 +41,9 @@
 import { addBackend, textFontData } from "@openlibsdev/font-forge";
 import { listNamedColors, namedColorTexts, findNamedColor } from "@openlibsdev/image-forge";
 
-const APP = { name: "PDF-Editor", version: "1.0.1", created: "2026-11-13" };
+const APP = { name: "PDF-Editor", version: "1.1.0", created: "2026-11-13" };
+/* where a watermark picture goes on a page ("fill": over the whole page) */
+const WATERMARK_POSITIONS = ["center", "topLeft", "topRight", "bottomLeft", "bottomRight", "fill"];
 const A4 = [595.28, 841.89];
 const SUBSTITUTE = { sans: "DejaVu Sans", serif: "DejaVu Serif", mono: "DejaVu Sans Mono" };
 const ANNOT = { SQUARE: 5, HIGHLIGHT: 9, INK: 15 };
@@ -49,7 +51,7 @@ const OBJ = { TEXT: 1, PATH: 2, IMAGE: 3, SHADING: 4, FORM: 5 };
 
 /* ----- fonts: bytes of every resolved font, by its registered name ----- */
 const fontBytes = {};
-addBackend("@openlibsdev/pdf-editor", function (name, bytes) { fontBytes[name] = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes); });
+addBackend("pdf-editor", function (name, bytes) { fontBytes[name] = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes); });
 function addFontBytes(name, bytes) { fontBytes[name] = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes); return name; }
 function isTrueTypeOrOpenType(b) {
     if (!b || b.length < 4) return false;
@@ -438,6 +440,45 @@ class PdfDocument {
         P.FPDFPage_GenerateContent(page);
     }
 
+    /* A picture on pages, as a watermark or a background: img = RGBA pixels { width, height, data }.
+       o: { pages (indexes; default every page), position (WATERMARK_POSITIONS, default "center"), size (% of the
+       page width, default 50), opacity (0..1, default 0.3), behind (under the page content, default false) }.
+       The picture stays upright on turned pages. -> the number of pages it was put on. */
+    watermark(img, o) {
+        o = o || {};
+        const pos = WATERMARK_POSITIONS.indexOf(o.position) >= 0 ? o.position : "center";
+        const size = Math.max(1, Math.min(100, +o.size || 50)), op = o.opacity == null ? 0.3 : Math.max(0, Math.min(1, +o.opacity));
+        const pages = (Array.isArray(o.pages) ? o.pages : Array.from({ length: this.pageCount }, function (_, k) { return k; }))
+            .filter(function (k) { return k >= 0 && k < this.pageCount; }, this);
+        const w = img.width, h = img.height, bmp = P.FPDFBitmap_Create(w, h, 1), ptr = P.FPDFBitmap_GetBuffer(bmp), stride = P.FPDFBitmap_GetStride(bmp), heap = M().HEAPU8;
+        for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+            const si = (y * w + x) * 4, d = ptr + y * stride + x * 4;
+            heap[d] = img.data[si + 2]; heap[d + 1] = img.data[si + 1]; heap[d + 2] = img.data[si]; heap[d + 3] = Math.round(img.data[si + 3] * op);
+        }
+        const K = 100;   // the view is measured in 1/100 pt, so the corners are exact
+        try {
+            pages.forEach(function (i) {
+                const page = this._page(i), ps = this.pageSize(i), view = { width: ps.width * K, height: ps.height * K };
+                let r;      // the picture's place as shown (points, y down)
+                if (pos === "fill") r = { left: 0, top: 0, width: ps.width, height: ps.height };
+                else {
+                    const ww = ps.width * size / 100, hh = ww * h / w, m = Math.min(ps.width, ps.height) * 0.04;
+                    r = { width: ww, height: hh,
+                        left: /Left$/.test(pos) ? m : /Right$/.test(pos) ? ps.width - ww - m : (ps.width - ww) / 2,
+                        top: /^top/.test(pos) ? m : /^bottom/.test(pos) ? ps.height - hh - m : (ps.height - hh) / 2 };
+                }
+                const at = function (x, y) { return this.toPage(i, view, x * K, y * K); }.bind(this);
+                const bl = at(r.left, r.top + r.height), br = at(r.left + r.width, r.top + r.height), tl = at(r.left, r.top);
+                const obj = P.FPDFPageObj_NewImageObj(this._doc);
+                if (!P.FPDFImageObj_SetBitmap(0, 0, obj, bmp)) { P.FPDFPageObj_Destroy(obj); throw new Error("pdf-editor: the image could not be added"); }
+                withMem(24, function (m) { putF32(m, [br.x - bl.x, br.y - bl.y, tl.x - bl.x, tl.y - bl.y, bl.x, bl.y]); P.FPDFPageObj_SetMatrix(obj, m); });
+                if (o.behind && P.FPDFPage_InsertObjectAtIndex) P.FPDFPage_InsertObjectAtIndex(page, obj, 0); else P.FPDFPage_InsertObject(page, obj);
+                P.FPDFPage_GenerateContent(page);
+            }, this);
+        } finally { P.FPDFBitmap_Destroy(bmp); }
+        return pages.length;
+    }
+
     /* ----- annotations ----- */
     _annot(page, type, rect, color, opacity) {
         const a = P.FPDFPage_CreateAnnot(page, type);
@@ -530,8 +571,8 @@ class PdfDocument {
 }
 
 const BarePdfEditor = {
-    APP, A4, SUBSTITUTE, setup, ready, open, create, addFontBytes, pdfFamilies, pdfTextFontData, fontFor, textFontData, PdfDocument,
+    APP, A4, SUBSTITUTE, WATERMARK_POSITIONS, setup, ready, open, create, addFontBytes, pdfFamilies, pdfTextFontData, fontFor, textFontData, PdfDocument,
     listNamedColors, namedColorTexts, findNamedColor
 };
 export default BarePdfEditor;
-export { APP, A4, SUBSTITUTE, setup, ready, open, create, addFontBytes, pdfFamilies, pdfTextFontData, fontFor, textFontData, PdfDocument, listNamedColors, namedColorTexts, findNamedColor };
+export { APP, A4, SUBSTITUTE, WATERMARK_POSITIONS, setup, ready, open, create, addFontBytes, pdfFamilies, pdfTextFontData, fontFor, textFontData, PdfDocument, listNamedColors, namedColorTexts, findNamedColor };

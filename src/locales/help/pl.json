@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Pierwsze kroki",
+   "Otwórz PDF (lub zacznij nowy pusty) w „Imporcie” na pasku narzędzi. Strona jest po prawej (na telefonie u góry), narzędzia po lewej (na telefonie na dole). Wszystko działa w przeglądarce: plik nie jest nigdzie wysyłany."
+  ],
+  [
+   "Edycja tekstu",
+   "Przy narzędziu „Edytuj tekst” akapity strony są obramowane. Kliknij akapit, zmień tekst bezpośrednio na stronie, a potem kliknij poza polem, aby zastosować (Esc anuluje, Ctrl+Enter zatwierdza). Stary tekst jest naprawdę usuwany z pliku, a nowy zapisywany na jego miejscu; łamie się w kolumnie akapitu, a to, co poniżej, przesuwa się w dół lub w górę."
+  ],
+  [
+   "Czcionki i styl",
+   "Przy włączonym „Zachowaj wygląd dokumentu” edytowany tekst zostaje w czcionce akapitu, gdy ma ona wszystkie wpisane litery; w przeciwnym razie używana jest najbliższa wolna czcionka (bezszeryfowa, szeryfowa lub o stałej szerokości, z zachowaniem pogrubienia i kursywy). Stosowany jest tylko nowy rozmiar lub kolor. Wyłącz, aby użyć czcionki, rozmiaru, pogrubienia, kursywy, podkreślenia i koloru z „Tekstu i czcionki”."
+  ],
+  [
+   "Dodawanie tekstu",
+   "Wybierz „Dodaj tekst”, kliknij, gdzie tekst ma się zaczynać, i pisz; obowiązują ustawienia „Tekstu i czcionki”. Na liście są tylko czcionki, które można osadzić w PDF: Zakon Text, DejaVu Sans, Serif i Mono oraz każda wgrana czcionka TTF lub OTF."
+  ],
+  [
+   "Rysowanie i zaznaczanie",
+   "„Rysuj” dodaje odręczną linię w wybranym kolorze i grubości. „Zaznacz” podświetla wiersze tekstu, po których przeciągniesz (na pustym miejscu – kolorowy prostokąt). Oba są adnotacjami: inne programy PDF je pokazują, edytują i drukują."
+  ],
+  [
+   "Trwałe ukrywanie",
+   "„Ukryj na zawsze” usuwa z samego pliku tekst, obrazy i rysunki pod zaznaczonym obszarem: nie da się ich skopiować, wyszukać ani odzyskać. Włącz czarny prostokąt, aby oznaczać takie miejsca."
+  ],
+  [
+   "Obrazy",
+   "Wybierz „Obraz”, wskaż plik PNG lub JPEG, a potem przeciągnij prostokąt na stronie: obraz zostanie w nim umieszczony z zachowaniem proporcji."
+  ],
+  [
+   "Strony",
+   "Miniatury pokazują wszystkie strony; kliknięcie otwiera stronę. Przyciski nad nimi obracają stronę, przesuwają ją wcześniej lub później, wstawiają za nią pustą stronę, duplikują ją, dodają na końcu strony innego PDF lub ją usuwają. Pod stroną są strzałki stron i powiększenie."
+  ],
+  [
+   "Znak wodny",
+   "Na karcie „Znak wodny” naciśnij „Wybierz obraz”, wybierz położenie, rozmiar i krycie, a potem „Nałóż na strony”. „Pod treścią (jako tło)” kładzie obraz pod tekstem, jako tło; „Cała strona” pokrywa stronę. Bez „Na każdej stronie” trafia tylko na bieżącą stronę. Może tu trafić także obraz wysłany z innej aplikacji."
+  ],
+  [
+   "Zapis, cofanie i dziennik",
+   "W „Eksporcie” pobierz edytowany PDF lub bieżącą stronę jako obraz PNG. Cofnij i Ponów działają dla każdej zmiany, a praca jest przechowywana w przeglądarce: „Przywróć niezapisaną pracę” w Imporcie ją przywraca. Ctrl+Z / Ctrl+Y cofają i ponawiają, Ctrl+S otwiera eksport, PageUp / PageDown zmieniają stronę; dziennik pokazuje działania i błędy."
+  ]
+ ]
+}

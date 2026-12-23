@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Fyrstu skref",
+   "Opnaðu PDF (eða byrjaðu á nýju auðu) í „Flytja inn“ á tækjastikunni. Síðan er hægra megin (efst í síma) og verkfærin vinstra megin (neðst í síma). Allt keyrir í vafranum þínum: skráin er ekki send neitt."
+  ],
+  [
+   "Textabreyting",
+   "Með „Breyta texta“ eru efnisgreinar síðunnar rammaðar inn. Smelltu á eina, breyttu textanum beint á síðunni og smelltu svo utan reitsins til að beita breytingunni (Esc hættir við, Ctrl+Enter beitir). Gamli textinn er í raun fjarlægður úr skránni og sá nýi skrifaður í hans stað; hann brotnar um í dálki efnisgreinarinnar og það sem er fyrir neðan færist niður eða upp."
+  ],
+  [
+   "Letur og stíll",
+   "Þegar „Halda útliti skjalsins“ er á helst breytti textinn í letri efnisgreinarinnar ef það hefur alla innslegnu stafina; annars er notað næsta frjálsa letur (steinskrift, fótaletur eða jafnbreitt, feitletrun og skáletrun halda sér). Aðeins ný stærð eða litur er notaður. Slökktu á því til að nota letur, stærð, feitletrun, skáletrun, undirstrikun og lit úr „Texti og letur“."
+  ],
+  [
+   "Texta bætt við",
+   "Veldu „Bæta við texta“, smelltu þar sem textinn á að byrja og skrifaðu; stillingar „Texti og letur“ gilda. Aðeins letur sem má fella inn í PDF eru í listanum: Zakon Text, DejaVu Sans, Serif og Mono og hvaða TTF- eða OTF-letur sem þú hleður upp."
+  ],
+  [
+   "Teikning og áherslulitun",
+   "„Teikna“ bætir við fríhendislínu í völdum lit og breidd. „Áherslulita“ merkir textalínurnar sem þú dregur yfir (á auðu svæði, litaðan ferhyrning). Hvort tveggja eru athugasemdir: önnur PDF-forrit sýna þær, breyta þeim og prenta."
+  ],
+  [
+   "Varanleg hulning",
+   "„Fela varanlega“ fjarlægir úr skránni sjálfri texta, myndir og teikningar undir dregna svæðinu: ekki er hægt að afrita, leita að eða endurheimta það. Kveiktu á svarta ferhyrningnum til að merkja slíka staði."
+  ],
+  [
+   "Myndir",
+   "Veldu „Mynd“, veldu PNG- eða JPEG-skrá og dragðu svo ferhyrning á síðunni: myndin er sett í hann og hlutföll hennar haldast."
+  ],
+  [
+   "Síður",
+   "Smámyndirnar sýna allar síður; smelltu á eina til að opna hana. Hnapparnir fyrir ofan snúa síðunni, færa hana framar eða aftar, setja auða síðu á eftir henni, tvöfalda hana, bæta síðum annars PDF aftast við eða eyða henni. Undir síðunni eru síðuörvar og aðdráttur."
+  ],
+  [
+   "Vatnsmerki",
+   "Í spjaldinu „Vatnsmerki“ ýtið á „Velja mynd“, veljið staðsetningu, stærð og ógegnsæi, síðan „Setja á síðurnar“. „Undir efninu (sem bakgrunnur)“ setur myndina undir textann, sem bakgrunn; „Öll síðan“ þekur síðuna. Án „Á hverri síðu“ fer það aðeins á núverandi síðu. Hingað getur líka komið mynd send úr öðru forriti."
+  ],
+  [
+   "Vistun, afturköllun og atvikaskrá",
+   "Í „Flytja út“ sækirðu breytta PDF-skjalið eða núverandi síðu sem PNG-mynd. Afturkalla og Endurtaka virka fyrir hverja breytingu og vinnan geymist í vafranum: „Endurheimta óvistaða vinnu“ í Flytja inn sækir hana. Ctrl+Z / Ctrl+Y afturkalla og endurtaka, Ctrl+S opnar útflutning, PageUp / PageDown fletta síðum; atvikaskráin sýnir aðgerðir og villur."
+  ]
+ ]
+}

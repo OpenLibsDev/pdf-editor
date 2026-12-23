@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Primeros pasos",
+   "Abra un PDF (o empiece uno nuevo vacío) en «Importar» de la barra de herramientas. La página está a la derecha (arriba en el móvil) y las herramientas a la izquierda (abajo en el móvil). Todo funciona en su navegador: el archivo no se sube a ninguna parte."
+  ],
+  [
+   "Editar texto",
+   "Con «Editar texto» elegido, los párrafos de la página aparecen enmarcados. Haga clic en uno, cambie el texto directamente en la página y haga clic fuera del cuadro para aplicarlo (Esc cancela, Ctrl+Intro aplica). El texto antiguo se elimina realmente del archivo y el nuevo se escribe en su lugar; se ajusta a la columna del párrafo y lo que hay debajo baja o sube."
+  ],
+  [
+   "Fuentes y estilo",
+   "Con «Mantener el aspecto del documento» activado, el texto editado se queda en la fuente del párrafo si esta tiene todas las letras escritas; si no, se usa la fuente libre más parecida (sin serifa, con serifa o monoespaciada, con negrita y cursiva). Solo se aplican un nuevo tamaño o color. Desactívelo para usar la fuente, el tamaño, la negrita, la cursiva, el subrayado y el color de «Texto y fuente»."
+  ],
+  [
+   "Añadir texto",
+   "Elija «Añadir texto», haga clic donde debe empezar el texto y escriba; se usan los ajustes de «Texto y fuente». Solo aparecen las fuentes que se pueden incrustar en un PDF: Zakon Text, DejaVu Sans, Serif y Mono, y cualquier fuente TTF u OTF que suba."
+  ],
+  [
+   "Dibujar y resaltar",
+   "«Dibujar» añade una línea a mano alzada del color y grosor elegidos. «Resaltar» marca las líneas de texto sobre las que arrastra (en un espacio vacío, un rectángulo de color). Ambos son anotaciones: otros programas de PDF los muestran, editan e imprimen."
+  ],
+  [
+   "Ocultar para siempre",
+   "«Ocultar» elimina del propio archivo el texto, las imágenes y los dibujos bajo la zona arrastrada: no se pueden copiar, buscar ni recuperar. Active el rectángulo negro para marcar esos lugares."
+  ],
+  [
+   "Imágenes",
+   "Elija «Imagen», seleccione un archivo PNG o JPEG y arrastre un rectángulo en la página: la imagen se coloca en él manteniendo sus proporciones."
+  ],
+  [
+   "Páginas",
+   "Las miniaturas muestran todas las páginas; haga clic en una para abrirla. Los botones de encima giran la página, la mueven antes o después, insertan una página en blanco detrás, la duplican, añaden al final las páginas de otro PDF o la eliminan. Bajo la página están las flechas de página y el zoom."
+  ],
+  [
+   "Marca de agua",
+   "En la tarjeta «Marca de agua» pulse «Elegir una imagen», elija posición, tamaño y opacidad y luego «Poner en las páginas». «Bajo el contenido (como fondo)» pone la imagen bajo el texto, como fondo; «Página entera» cubre la página. Sin «En todas las páginas» va solo en la página actual. También puede llegar aquí una imagen enviada desde otra aplicación."
+  ],
+  [
+   "Guardar, deshacer y registro",
+   "En «Exportar» descargue el PDF editado o la página actual como imagen PNG. Deshacer y Rehacer funcionan con cada cambio, y su trabajo se guarda en el navegador: «Restaurar el trabajo no guardado» en Importar lo recupera. Ctrl+Z / Ctrl+Y deshacen y rehacen, Ctrl+S abre la exportación, Re Pág / Av Pág cambian de página; el registro muestra acciones y errores."
+  ]
+ ]
+}

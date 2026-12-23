@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Başlarken",
+   "Araç çubuğundaki “İçe aktar”dan bir PDF açın (ya da yeni boş bir belge başlatın). Sayfa sağda (telefonda üstte), araçlar solda (telefonda altta). Her şey tarayıcınızda çalışır: dosya hiçbir yere yüklenmez."
+  ],
+  [
+   "Metni düzenleme",
+   "“Metni düzenle” seçiliyken sayfadaki paragraflar çerçeve içinde görünür. Birine tıklayın, metni doğrudan sayfada değiştirin, sonra uygulamak için kutunun dışına tıklayın (Esc iptal eder, Ctrl+Enter uygular). Eski metin dosyadan gerçekten kaldırılır ve yenisi onun yerine yazılır; paragrafın sütununa göre satır kaydırılır, alttaki içerik aşağı veya yukarı kayar."
+  ],
+  [
+   "Yazı tipleri ve stil",
+   "“Belgenin görünümünü koru” açıkken, düzenlenen metin yazdığınız tüm harfler o yazı tipinde varsa paragrafın kendi yazı tipinde kalır; yoksa en yakın ücretsiz yazı tipi kullanılır (tırnaksız, tırnaklı veya eş aralıklı; kalın ve italik korunur). Yalnızca yeni boyut veya renk uygulanır. “Metin ve yazı tipi”ndeki yazı tipi, boyut, kalın, italik, altı çizili ve rengi kullanmak için kapatın."
+  ],
+  [
+   "Metin ekleme",
+   "“Metin ekle”yi seçin, metnin başlayacağı yere tıklayın ve yazın; “Metin ve yazı tipi” ayarları kullanılır. Yalnızca PDF'e gömülebilen yazı tipleri listelenir: Zakon Text, DejaVu Sans, Serif ve Mono ile yüklediğiniz her TTF veya OTF yazı tipi."
+  ],
+  [
+   "Çizme ve vurgulama",
+   "“Çiz” seçilen renk ve kalınlıkta serbest bir çizgi ekler. “Vurgula” üzerinden sürüklediğiniz metin satırlarını işaretler (boş alanda renkli bir dikdörtgen ekler). İkisi de açıklamadır: diğer PDF programları bunları gösterir, düzenler ve yazdırır."
+  ],
+  [
+   "Kalıcı gizleme",
+   "“Kalıcı gizle” sürüklediğiniz alanın altındaki metni, resimleri ve çizimleri dosyanın kendisinden kaldırır: kopyalanamaz, aranamaz ve geri getirilemez. Bu yerleri işaretlemek için siyah dikdörtgeni açın."
+  ],
+  [
+   "Resimler",
+   "“Resim”i seçin, bir PNG veya JPEG dosyası seçin, sonra sayfada bir dikdörtgen sürükleyin: resim oranları korunarak içine yerleştirilir."
+  ],
+  [
+   "Sayfalar",
+   "Küçük resimler tüm sayfaları gösterir; birine tıklamak sayfayı açar. Üstlerindeki düğmeler sayfayı döndürür, öne veya arkaya taşır, arkasına boş bir sayfa ekler, çoğaltır, başka bir PDF'in sayfalarını sona ekler veya siler. Sayfanın altında sayfa okları ve yakınlaştırma bulunur."
+  ],
+  [
+   "Filigran",
+   "“Filigran” kartında “Resim seç” düğmesine basın, konumu, boyutu ve opaklığı seçin, sonra “Sayfalara koy”. “İçeriğin altında (arka plan olarak)” resmi metnin altına, arka plan olarak koyar; “Tüm sayfa” sayfayı kaplar. “Her sayfada” olmadan yalnızca geçerli sayfaya eklenir. Başka bir uygulamadan gönderilen resim de buraya gelebilir."
+  ],
+  [
+   "Kaydetme, geri alma ve günlük",
+   "“Dışa aktar”da düzenlenen PDF'i veya geçerli sayfayı PNG resmi olarak indirin. Geri al ve Yinele her değişiklik için çalışır ve çalışmanız tarayıcıda saklanır: İçe aktar'daki “Kaydedilmemiş çalışmayı geri yükle” onu geri getirir. Ctrl+Z / Ctrl+Y geri alır ve yineler, Ctrl+S dışa aktarmayı açar, PageUp / PageDown sayfayı değiştirir; günlük eylemleri ve hataları gösterir."
+  ]
+ ]
+}

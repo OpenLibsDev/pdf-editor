@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Hasteko",
+   "Ireki PDF bat (edo hasi berri huts bat) tresna-barrako «Inportatu» atalean. Orria eskuinean dago (mugikorrean goian) eta tresnak ezkerrean (mugikorrean behean). Dena zure nabigatzailean dabil: fitxategia ez da inora igotzen."
+  ],
+  [
+   "Testua editatu",
+   "«Editatu testua» aukeratuta, orriko paragrafoak markoan agertzen dira. Egin klik batean, aldatu testua zuzenean orrian eta egin klik koadrotik kanpo aplikatzeko (Esc-ek bertan behera uzten du, Ctrl+Enter-ek aplikatzen du). Testu zaharra benetan kentzen da fitxategitik eta berria haren lekuan idazten da; paragrafoaren zutabera egokitzen da, eta azpikoa behera edo gora mugitzen da."
+  ],
+  [
+   "Letra-tipoak eta estiloa",
+   "«Mantendu dokumentuaren itxura» aktibatuta, editatutako testua paragrafoaren letra-tipoan geratzen da idatzitako letra guztiak baditu; bestela, antzeko letra-tipo libre bat erabiltzen da (serif gabea, serifduna edo tarte finkokoa, lodia eta etzana mantenduz). Tamaina edo kolore berria bakarrik aplikatzen da. Desaktibatu «Testua eta letra-tipoa» ataleko letra-tipoa, tamaina, lodia, etzana, azpimarra eta kolorea erabiltzeko."
+  ],
+  [
+   "Testua gehitu",
+   "Aukeratu «Gehitu testua», egin klik testua hasi behar den lekuan eta idatzi; «Testua eta letra-tipoa» ataleko ezarpenak erabiltzen dira. PDF batean txerta daitezkeen letra-tipoak bakarrik agertzen dira: Zakon Text, DejaVu Sans, Serif eta Mono, eta kargatzen duzun edozein TTF edo OTF letra-tipo."
+  ],
+  [
+   "Marraztu eta nabarmendu",
+   "«Marraztu» aukerak aukeratutako kolore eta lodierako esku libreko marra bat gehitzen du. «Nabarmendu» aukerak arrastatzen dituzun testu-lerroak markatzen ditu (leku hutsean, kolore-laukizuzen bat). Biak oharrak dira: beste PDF programek erakutsi, editatu eta inprimatzen dituzte."
+  ],
+  [
+   "Betiko ezkutatu",
+   "«Ezkutatu» aukerak arrastatutako eremuaren azpiko testua, irudiak eta marrazkiak fitxategitik bertatik kentzen ditu: ezin dira kopiatu, bilatu edo berreskuratu. Aktibatu laukizuzen beltza leku horiek markatzeko."
+  ],
+  [
+   "Irudiak",
+   "Aukeratu «Irudia», hautatu PNG edo JPEG fitxategi bat eta arrastatu laukizuzen bat orrian: irudia bertan jartzen da proportzioak mantenduz."
+  ],
+  [
+   "Orriak",
+   "Miniaturek orri guztiak erakusten dituzte; klik eginda orria irekitzen da. Gaineko botoiek orria biratzen dute, lehenago edo geroago mugitzen dute, ondoren orri huts bat txertatzen dute, bikoizten dute, beste PDF baten orriak amaieran gehitzen dituzte edo ezabatzen dute. Orriaren azpian orri-geziak eta zooma daude."
+  ],
+  [
+   "Ur-marka",
+   "«Ur-marka» txartelean sakatu «Aukeratu irudia», aukeratu kokapena, tamaina eta opakutasuna, eta gero «Jarri orrietan». «Edukiaren azpian (atzealde gisa)» irudia testuaren azpian jartzen du, atzealde gisa; «Orri osoa» orri osoa estaltzen du. «Orri guztietan» gabe uneko orrian bakarrik jartzen da. Beste aplikazio batetik bidalitako irudia ere hona etor daiteke."
+  ],
+  [
+   "Gorde, desegin eta egunkaria",
+   "«Esportatu» atalean deskargatu editatutako PDFa edo uneko orria PNG irudi gisa. Desegin eta Berregin aldaketa guztietan dabiltza, eta lana nabigatzailean gordetzen da: Inportatu ataleko «Leheneratu gorde gabeko lana» aukerak itzultzen du. Ctrl+Z / Ctrl+Y desegin eta berregin, Ctrl+S esportazioa irekitzen du, PageUp / PageDown orria aldatzen dute; egunkariak ekintzak eta erroreak erakusten ditu."
+  ]
+ ]
+}

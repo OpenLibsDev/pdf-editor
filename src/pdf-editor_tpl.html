@@ -1,0 +1,166 @@
+<!--
+  pdf-editor_tpl.html — the template of the PDF editor: its blocks in App-Kit's frame
+  (app-kit/app-kit_tpl.html: the title bar, toolbar, heading, the "Settings" and "Result" cards, the windows).
+  pdf-editor_ui.js puts it into the page; on the site the server renders the same markup (_inc/tpl.php).
+  Texts: data-i18n keys of locales/<lang>.json. A block of the same name in the page (pdf-editor.html) replaces the block here.
+-->
+
+<!-- the open file -->
+<template data-block="result-actions">
+  <i class="bi bi-file-earmark-pdf text-secondary" aria-hidden="true"></i><span class="small text-secondary text-truncate" id="fileName" data-i18n="noFile">No file open</span>
+</template>
+
+<template data-block="result">
+  <div class="bg-body-secondary rounded text-center overflow-auto p-2">
+    <div id="stage" class="pe-stage d-inline-block position-relative shadow-sm bg-white mw-100">
+      <canvas id="pageCanvas" class="d-block mw-100"></canvas>
+      <canvas id="overlayCanvas" class="position-absolute top-0 start-0 w-100 h-100"></canvas>
+      <textarea id="editBox" class="pe-edit position-absolute d-none" spellcheck="false"></textarea>
+    </div>
+    <div id="emptyHint" class="text-secondary py-5" data-i18n="openHint">Open a PDF in Import, or start a new empty one there.</div>
+  </div>
+</template>
+
+<!-- pages and zoom -->
+<template data-block="result-foot">
+  <div class="card-footer d-flex flex-wrap align-items-center gap-2">
+          <div class="btn-group btn-group-sm">
+            <button id="prevBtn" class="btn btn-outline-secondary" type="button" data-i18n-title="nav.prev" disabled title="Previous page"><i class="bi bi-chevron-left"></i></button>
+            <span id="pageInfo" class="btn btn-outline-secondary disabled">–</span>
+            <button id="nextBtn" class="btn btn-outline-secondary" type="button" data-i18n-title="nav.next" disabled title="Next page"><i class="bi bi-chevron-right"></i></button>
+          </div>
+          <div class="btn-group btn-group-sm">
+            <button id="zoomOutBtn" class="btn btn-outline-secondary" type="button" data-i18n-title="zoomOut" disabled title="Zoom out"><i class="bi bi-zoom-out"></i></button>
+            <span id="zoomVal" class="btn btn-outline-secondary pe-none">100%</span>
+            <button id="zoomInBtn" class="btn btn-outline-secondary" type="button" data-i18n-title="zoomIn" disabled title="Zoom in"><i class="bi bi-zoom-in"></i></button>
+          </div>
+          <div id="peStatus" class="small text-secondary ms-auto text-truncate" role="status"></div>
+        </div>
+</template>
+
+<template data-block="settings">
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-tools" aria-hidden="true"></i><span data-i18n="cardTools">Tools</span></summary>
+    <div class="ol-sec-body">
+      <div class="row g-2 mb-2" id="toolGroup">
+        <div class="col-6"><input type="radio" class="btn-check" name="tool" id="tool-select" value="select" checked><label class="btn btn-outline-primary w-100 h-100 text-start d-flex align-items-center pe-tool" for="tool-select"><i class="bi bi-cursor-text me-1"></i><span data-i18n="tool.select">Edit text</span></label></div>
+        <div class="col-6"><input type="radio" class="btn-check" name="tool" id="tool-text" value="text"><label class="btn btn-outline-primary w-100 h-100 text-start d-flex align-items-center pe-tool" for="tool-text"><i class="bi bi-fonts me-1"></i><span data-i18n="tool.text">Add text</span></label></div>
+        <div class="col-6"><input type="radio" class="btn-check" name="tool" id="tool-draw" value="draw"><label class="btn btn-outline-primary w-100 h-100 text-start d-flex align-items-center pe-tool" for="tool-draw"><i class="bi bi-pencil me-1"></i><span data-i18n="tool.draw">Draw</span></label></div>
+        <div class="col-6"><input type="radio" class="btn-check" name="tool" id="tool-highlight" value="highlight"><label class="btn btn-outline-primary w-100 h-100 text-start d-flex align-items-center pe-tool" for="tool-highlight"><i class="bi bi-highlighter me-1"></i><span data-i18n="tool.highlight">Highlight</span></label></div>
+        <div class="col-6"><input type="radio" class="btn-check" name="tool" id="tool-redact" value="redact"><label class="btn btn-outline-primary w-100 h-100 text-start d-flex align-items-center pe-tool" for="tool-redact"><i class="bi bi-eraser me-1"></i><span data-i18n="tool.redact">Redact</span></label></div>
+        <div class="col-6"><input type="radio" class="btn-check" name="tool" id="tool-image" value="image"><label class="btn btn-outline-primary w-100 h-100 text-start d-flex align-items-center pe-tool" for="tool-image"><i class="bi bi-image me-1"></i><span data-i18n="tool.image">Image</span></label></div>
+      </div>
+      <div class="form-text mb-3" id="toolHint"></div>
+      <input type="file" id="imageFile" accept="image/*,.heic,.heif,.avif,.jxl,.tif,.tiff,.psd,.xcf,.ico,.cur,.bmp,.dds,.exr,.hdr,.tga,.pcx,.ppm,.pgm,.pbm,.pnm,.jp2,.j2k,.dng,.cr2,.cr3,.nef,.arw,.orf,.rw2,.raf,.svg" class="d-none">
+      <div class="row g-2">
+        <div class="col-12 col-sm-7">
+          <label class="form-label small mb-1" for="annotColor" data-i18n="lblAnnotColor">Drawing and highlight color</label>
+          <input id="annotColor" type="color" class="form-control form-control-color" value="#ffd400">
+        </div>
+        <div class="col-12 col-sm-5">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="inkWidth"><span data-i18n="lblInkWidth">Line width</span><output id="inkWidthOut" class="text-secondary">2</output></label>
+          <input id="inkWidth" type="range" min="1" max="12" step="1" value="2" class="form-range">
+        </div>
+        <div class="col-12">
+          <div class="form-check form-switch"><input class="form-check-input" type="checkbox" id="redactBox"><label class="form-check-label small" for="redactBox" data-i18n="lblRedactBox">Mark redacted areas with a black box</label></div>
+        </div>
+      </div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-type" aria-hidden="true"></i><span data-i18n="cardText">Text and font</span></summary>
+    <div class="ol-sec-body">
+      <div class="form-check form-switch mb-1"><input class="form-check-input" type="checkbox" id="keepLook" checked><label class="form-check-label" for="keepLook" data-i18n="lblKeepLook">Keep the document's look when editing</label></div>
+      <div class="form-text mb-3" data-i18n="keepLookHint">Edited text keeps the paragraph's own font when it has every letter, otherwise the closest free substitute; only a new size or color is applied. Off: the settings below are used.</div>
+
+      <div id="pdfTextFont"></div>
+      <div id="textExtra">
+        <label class="form-label small mb-1" for="textColor" data-i18n="lblTextColor">Text color</label>
+        <input id="textColor" type="color" class="form-control form-control-color" value="#000000">
+      </div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-files" aria-hidden="true"></i><span data-i18n="cardPages">Pages</span></summary>
+    <div class="ol-sec-body">
+      <div class="d-flex flex-wrap gap-2 mb-3">
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="pgRotate" data-i18n-title="pg.rotate" disabled title="Rotate"><i class="bi bi-arrow-clockwise"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="pgLeft" data-i18n-title="pg.left" disabled title="Move earlier"><i class="bi bi-arrow-left-square"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="pgRight" data-i18n-title="pg.right" disabled title="Move later"><i class="bi bi-arrow-right-square"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="pgBlank" data-i18n-title="pg.blank" disabled title="Insert a blank page"><i class="bi bi-file-earmark-plus"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="pgDuplicate" data-i18n-title="pg.duplicate" disabled title="Duplicate"><i class="bi bi-copy"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="pgMerge" data-i18n-title="pg.merge" disabled title="Add pages from another PDF"><i class="bi bi-union"></i></button>
+        <button type="button" class="btn btn-sm btn-outline-danger" id="pgDelete" data-i18n-title="pg.delete" disabled title="Delete the page"><i class="bi bi-trash"></i></button>
+        <input type="file" id="mergeFile" accept="application/pdf" class="d-none">
+      </div>
+      <div id="rail" class="d-flex flex-wrap gap-2"></div>
+
+    </div>
+  </details>
+  <details class="ol-sec" open>
+    <summary><i class="bi bi-badge-tm" aria-hidden="true"></i><span data-i18n="cardWatermark">Watermark</span></summary>
+    <div class="ol-sec-body">
+      <div class="d-flex align-items-center gap-2 mb-2">
+        <img id="wmThumb" class="pe-thumb-img d-none" alt="">
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="wmPick"><i class="bi bi-image me-1" aria-hidden="true"></i><span data-i18n="wm.pick">Choose a picture</span></button>
+        <input type="file" id="wmFile" accept="image/*,.heic,.heif,.avif,.svg" class="d-none">
+      </div>
+      <div class="row g-2">
+        <div class="col-12">
+          <label class="form-label small mb-1" for="wmPos" data-i18n="wm.pos">Position</label>
+          <!-- {positions}: where on the page the watermark goes -->
+          <select id="wmPos" class="form-select form-select-sm"><option>{positions}</option></select>
+        </div>
+        <div class="col-12 col-sm-6" id="wmSizeWrap">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="wmSize"><span data-i18n="wm.size">Size</span><output id="wmSizeOut" class="text-secondary">50%</output></label>
+          <input id="wmSize" type="range" min="5" max="100" step="5" value="50" class="form-range">
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label small mb-1 d-flex justify-content-between" for="wmOpacity"><span data-i18n="wm.opacity">Opacity</span><output id="wmOpacityOut" class="text-secondary">30%</output></label>
+          <input id="wmOpacity" type="range" min="0.05" max="1" step="0.05" value="0.3" class="form-range">
+        </div>
+        <div class="col-12">
+          <div class="form-check form-switch"><input class="form-check-input" type="checkbox" id="wmBehind"><label class="form-check-label small" for="wmBehind" data-i18n="wm.behind">Under the content (as a background)</label></div>
+          <div class="form-check form-switch"><input class="form-check-input" type="checkbox" id="wmAll" checked><label class="form-check-label small" for="wmAll" data-i18n="wm.all">On every page</label></div>
+        </div>
+        <div class="col-12">
+          <button type="button" class="btn btn-sm btn-primary w-100" id="wmApply" disabled><i class="bi bi-check2 me-1" aria-hidden="true"></i><span data-i18n="wm.apply">Put on the pages</span></button>
+        </div>
+      </div>
+
+    </div>
+  </details>
+</template>
+
+<template data-block="export-body">
+  <p class="text-secondary small" data-i18n="exportDesc">Download the edited PDF, or the current page as a picture.</p>
+  <div class="mb-3">
+    <label class="form-label small mb-1" for="exportName" data-i18n="lblFileName">File name</label>
+    <input id="exportName" class="form-control" value="edited.pdf">
+  </div>
+  <div class="d-grid gap-2">
+    <button type="button" class="btn btn-primary" id="downloadPdfBtn" disabled><i class="bi bi-file-earmark-pdf me-1"></i><span data-i18n="btnDownloadPdf">Download PDF</span></button>
+    <button type="button" class="btn btn-outline-primary" id="downloadPngBtn" disabled><i class="bi bi-file-earmark-image me-1"></i><span data-i18n="btnDownloadPng">Current page as PNG</span></button>
+  </div>
+
+</template>
+
+<template data-block="import-body">
+  <p class="text-secondary small" data-i18n="importDesc">Open a PDF file, or start a new empty document.</p>
+  <div class="mb-3">
+    <label class="form-label" for="importPdf" data-i18n="importPdf">PDF file</label>
+    <input id="importPdf" type="file" class="form-control" accept="application/pdf,.pdf">
+  </div>
+  <button id="newBtn" type="button" class="btn btn-outline-secondary w-100 mb-2" data-bs-dismiss="modal"><i class="bi bi-file-earmark-plus me-1"></i><span data-i18n="btnNew">New empty PDF (A4)</span></button>
+
+  <button id="restoreWork" type="button" class="btn btn-outline-primary w-100" data-bs-dismiss="modal" disabled><i class="bi bi-arrow-counterclockwise me-1"></i><span data-i18n="restoreWork">Restore unsaved work</span></button>
+  <div id="restoreWorkInfo" class="form-text text-center"></div>
+
+</template>
+
+<!-- a page in the list of pages (the interface copies it per page) -->
+<template data-block="thumb">
+  <button type="button" class="pe-thumb btn btn-outline-secondary p-1 d-flex flex-column align-items-center"><img class="border bg-white" alt=""><span class="small"></span></button>
+</template>

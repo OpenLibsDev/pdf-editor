@@ -1,0 +1,44 @@
+{
+ "sections": [
+  [
+   "Pour commencer",
+   "Ouvrez un PDF (ou commencez-en un nouveau vide) dans « Importer » de la barre d'outils. La page est à droite (en haut sur un téléphone), les outils à gauche (en dessous sur un téléphone). Tout se passe dans votre navigateur : le fichier n'est envoyé nulle part."
+  ],
+  [
+   "Modifier le texte",
+   "Avec « Modifier le texte », les paragraphes de la page sont encadrés. Cliquez sur l'un d'eux, changez le texte directement sur la page, puis cliquez hors du cadre pour l'appliquer (Échap annule, Ctrl+Entrée applique). L'ancien texte est réellement retiré du fichier et le nouveau est écrit à sa place ; il passe à la ligne dans la colonne du paragraphe, et ce qui est dessous descend ou remonte."
+  ],
+  [
+   "Polices et mise en forme",
+   "Avec « Garder l'aspect du document », le texte modifié reste dans la police du paragraphe si elle contient toutes les lettres tapées ; sinon la police libre la plus proche est utilisée (sans empattement, avec empattement ou à chasse fixe, gras et italique conservés). Seuls une nouvelle taille ou une nouvelle couleur s'appliquent. Désactivez-le pour utiliser la police, la taille, le gras, l'italique, le soulignement et la couleur de « Texte et police »."
+  ],
+  [
+   "Ajouter du texte",
+   "Choisissez « Ajouter du texte », cliquez là où le texte doit commencer et tapez ; les réglages de « Texte et police » s'appliquent. Seules les polices intégrables dans un PDF sont proposées : Zakon Text, DejaVu Sans, Serif et Mono, et toute police TTF ou OTF que vous importez."
+  ],
+  [
+   "Dessiner et surligner",
+   "« Dessiner » ajoute un trait à main levée dans la couleur et l'épaisseur choisies. « Surligner » marque les lignes de texte que vous balayez (sur un espace vide, un rectangle coloré). Ce sont des annotations : les autres logiciels PDF les affichent, les modifient et les impriment."
+  ],
+  [
+   "Masquer pour de bon",
+   "« Masquer » retire du fichier lui-même le texte, les images et les dessins sous la zone tracée : impossible de les copier, de les rechercher ou de les récupérer. Activez le rectangle noir pour signaler ces endroits."
+  ],
+  [
+   "Images",
+   "Choisissez « Image », sélectionnez un fichier PNG ou JPEG, puis tracez un rectangle sur la page : l'image y est placée en gardant ses proportions."
+  ],
+  [
+   "Pages",
+   "Les miniatures montrent toutes les pages ; un clic ouvre la page. Les boutons au-dessus font pivoter la page, la déplacent avant ou après, insèrent une page vierge après elle, la dupliquent, ajoutent à la fin les pages d'un autre PDF ou la suppriment. Sous la page se trouvent les flèches de pages et le zoom."
+  ],
+  [
+   "Filigrane",
+   "Dans la carte « Filigrane », appuyez sur « Choisir une image », choisissez la position, la taille et l’opacité, puis « Appliquer aux pages ». « Sous le contenu (en fond) » place l’image sous le texte, en fond ; « Page entière » couvre la page. Sans « Sur chaque page », il ne va que sur la page actuelle. Une image envoyée depuis une autre application peut aussi aller ici."
+  ],
+  [
+   "Enregistrement, annulation et journal",
+   "Dans « Exporter », téléchargez le PDF modifié ou la page courante en image PNG. Annuler et Rétablir valent pour chaque modification, et votre travail est gardé dans le navigateur : « Restaurer le travail non enregistré » dans Importer le récupère. Ctrl+Z / Ctrl+Y annulent et rétablissent, Ctrl+S ouvre l'export, Page préc. / Page suiv. changent de page ; le journal liste actions et erreurs."
+  ]
+ ]
+}
