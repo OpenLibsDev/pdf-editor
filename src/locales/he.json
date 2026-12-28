@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "למטה מימין",
  "wmpos.fill": "כל העמוד",
  "logWmPicked": "תמונת סימן המים: {name}",
- "logWatermark": "סימן המים נוסף לעמודים: {n}"
+ "logWatermark": "סימן המים נוסף לעמודים: {n}",
+ "readNoText": "בקובץ ה־PDF הזה אין טקסט להקראה: ייתכן שהעמודים הם תמונות סרוקות."
 }

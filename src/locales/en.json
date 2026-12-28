@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Bottom right",
  "wmpos.fill": "Whole page",
  "logWmPicked": "Watermark picture: {name}",
- "logWatermark": "Watermark added to {n} page(s)"
+ "logWatermark": "Watermark added to {n} page(s)",
+ "readNoText": "This PDF has no text to read aloud: its pages may be scanned pictures."
 }

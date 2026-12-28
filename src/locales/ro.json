@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Jos dreapta",
  "wmpos.fill": "Toată pagina",
  "logWmPicked": "Imaginea filigranului: {name}",
- "logWatermark": "Filigran adăugat pe {n} pagină(i)"
+ "logWatermark": "Filigran adăugat pe {n} pagină(i)",
+ "readNoText": "Acest PDF nu are text de citit cu voce tare: poate că paginile sunt imagini scanate."
 }

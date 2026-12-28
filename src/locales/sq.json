@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Poshtë djathtas",
  "wmpos.fill": "Faqja e plotë",
  "logWmPicked": "Figura e filigranit: {name}",
- "logWatermark": "Filigrani u shtua në faqe: {n}"
+ "logWatermark": "Filigrani u shtua në faqe: {n}",
+ "readNoText": "Ky PDF nuk ka tekst për t’u lexuar me zë: ndoshta faqet janë figura të skanuara."
 }

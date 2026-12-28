@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Unten rechts",
  "wmpos.fill": "Ganze Seite",
  "logWmPicked": "Bild des Wasserzeichens: {name}",
- "logWatermark": "Wasserzeichen auf {n} Seite(n) gesetzt"
+ "logWatermark": "Wasserzeichen auf {n} Seite(n) gesetzt",
+ "readNoText": "Dieses PDF enthält keinen Text zum Vorlesen: Die Seiten sind vielleicht gescannte Bilder."
 }

@@ -8,6 +8,9 @@
   resize: none; overflow: hidden; white-space: pre-wrap; overflow-wrap: break-word; box-sizing: border-box; font-family: sans-serif;
 }
 .pe-edit.pe-new { border-color: var(--bs-success); }
+/* the paragraph being read aloud: a light mark over the page (the text stays dark through it) */
+.pe-read { position: absolute; z-index: 4; pointer-events: none; border-radius: 3px; mix-blend-mode: multiply; }
+.pe-read.ol-read-now { background-color: rgba(var(--bs-primary-rgb), .22) !important; box-shadow: none; }
 .pe-thumb img { max-height: 110px; max-width: 90px; }
 .pe-thumb.active { border-color: var(--bs-primary); box-shadow: 0 0 0 .15rem var(--bs-primary); }
 .pe-thumb-img { width: 40px; height: 40px; object-fit: contain; border-radius: .25rem; background: var(--bs-secondary-bg); }

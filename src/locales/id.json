@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Kanan bawah",
  "wmpos.fill": "Seluruh halaman",
  "logWmPicked": "Gambar tanda air: {name}",
- "logWatermark": "Tanda air ditambahkan ke {n} halaman"
+ "logWatermark": "Tanda air ditambahkan ke {n} halaman",
+ "readNoText": "PDF ini tidak memiliki teks untuk dibacakan: mungkin halamannya berupa gambar hasil pindaian."
 }

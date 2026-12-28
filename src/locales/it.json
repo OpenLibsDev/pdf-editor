@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "In basso a destra",
  "wmpos.fill": "Pagina intera",
  "logWmPicked": "Immagine della filigrana: {name}",
- "logWatermark": "Filigrana aggiunta su {n} pagina/e"
+ "logWatermark": "Filigrana aggiunta su {n} pagina/e",
+ "readNoText": "Questo PDF non contiene testo da leggere ad alta voce: forse le pagine sono immagini scansionate."
 }

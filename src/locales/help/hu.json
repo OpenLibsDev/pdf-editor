@@ -30,7 +30,7 @@
   ],
   [
    "Oldalak",
-   "A bélyegképek minden oldalt mutatnak; kattintásra megnyílik az oldal. A fölöttük lévő gombok elforgatják az oldalt, előrébb vagy hátrébb viszik, üres oldalt szúrnak be utána, megkettőzik, egy másik PDF oldalait a végére fűzik, vagy törlik. Az oldal alatt vannak a lapozónyilak és a nagyítás."
+   "A bélyegképek minden oldalt mutatnak; kattintásra megnyílik az oldal. A fölöttük lévő gombok elforgatják az oldalt, előrébb vagy hátrébb viszik, üres oldalt szúrnak be utána, megkettőzik, egy másik PDF oldalait a végére fűzik, vagy törlik. Az oldal alatt vannak a lapozónyilak és a nagyítás. A mellettük lévő hangszóró gomb az aktuális oldaltól kezdve felolvassa a dokumentumot az eszköz hangjaival, és kiemeli az éppen felolvasott bekezdést; a leállításhoz nyomja meg újra."
   ],
   [
    "Vízjel",

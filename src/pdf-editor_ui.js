@@ -32,6 +32,7 @@ let app = null, block = null;   // App-Kit: texts, intro, help, journal, autosav
 let view = null;                 // { width, height } of the rendered page (canvas pixels)
 let editing = null;              // { para, x, yTop, isNew, original }
 let drag = null, pendingImage = null;
+let reader = null;               // "Read aloud" of the pages (App-Kit: shared/read-aloud.js)
 
 function injectOwnCss() {
     if (document.querySelector('link[href$="pdf-editor.css"]')) return;
@@ -66,6 +67,7 @@ function updateControls() {
     $("pgLeft").disabled = !has || pageIndex <= 0;
     $("pgRight").disabled = !has || pageIndex >= n - 1;
     $("pgDelete").disabled = !has || n <= 1;
+    $("readBtn").disabled = !has;
     $("wmApply").disabled = !has || !wmImage;
     $("undoBtn").disabled = historyIndex <= 0;
     $("redoBtn").disabled = historyIndex >= history.length - 1;
@@ -113,10 +115,40 @@ function renderRail() {
     markThumb();
 }
 function markThumb() { $("rail").querySelectorAll(".pe-thumb").forEach(function (b) { b.classList.toggle("active", +b.dataset.page === pageIndex); }); }
-function goTo(i) { closeEditor(false); pageIndex = Math.max(0, Math.min(i, doc.pageCount - 1)); renderPage(); }
+function goTo(i) {
+    closeEditor(false); pageIndex = Math.max(0, Math.min(i, doc.pageCount - 1)); renderPage();
+    // while it reads: on from this page (no text from here to the end: the reading stops)
+    if (reader && reader.reading() && !reader.seek(function (b) { return b.page >= pageIndex; })) reader.stop();
+}
+
+/* ----- read aloud: the text of the pages from the open one to the end, in the language it is written in; the
+   paragraph being read is marked on the page (one mark, moved over it) and the page turns when the next one begins ----- */
+function stopReading() { if (reader && reader.reading()) reader.stop(); }
+function readBlocks() {
+    const out = [];
+    if (!doc) return out;
+    for (let p = 0; p < doc.pageCount; p++) {
+        let paras = [];
+        try { paras = doc.paragraphs(p); } catch (e) { fail("text " + (p + 1), e); }
+        paras.forEach(function (para, k) { if (para.text && para.text.trim()) out.push({ text: para.text, page: p, index: k, el: $("readMark") }); });
+    }
+    if (!out.length) status(t("readNoText"), true);    // scanned pages: pictures of text
+    return out;
+}
+function markRead(b) {
+    const m = $("readMark");
+    if (b.page !== pageIndex) { pageIndex = b.page; renderPage(); }
+    const para = doc && view ? doc.paragraphs(pageIndex)[b.index] : null;
+    if (!para) { m.classList.add("d-none"); return; }
+    const r = doc.rectToView(pageIndex, view, para.bounds), pad = 3;
+    const pc = function (v, of) { return (100 * v / of).toFixed(3) + "%"; };
+    m.style.left = pc(r.left - pad, view.width); m.style.top = pc(r.top - pad, view.height);
+    m.style.width = pc(r.width + 2 * pad, view.width); m.style.height = pc(r.height + 2 * pad, view.height);
+    m.classList.remove("d-none");
+}
 
 /* ----- history (each step is the saved document) ----- */
-function changed() { rev++; if (app) app.touch(); }
+function changed() { rev++; stopReading(); if (app) app.touch(); }
 function snapshot() {
     const bytes = doc.save();
     history = history.slice(0, historyIndex + 1); history.push(bytes);
@@ -124,6 +156,7 @@ function snapshot() {
     historyIndex = history.length - 1;
 }
 async function loadBytes(bytes, name, record) {
+    stopReading();                                   // another document, or another step of this one
     if (doc) { doc.close(); doc = null; }
     doc = await PdfEditor.open(bytes);
     if (name != null) fileName = name;
@@ -172,6 +205,7 @@ function blockStyle() {
 
 /* ----- editing a paragraph right on the page ----- */
 function openEditor(para, x, yTop) {
+    stopReading();
     const box = $("editBox"), c = $("pageCanvas"), cssScale = c.getBoundingClientRect().width / c.width;
     let r;
     // the block shows the paragraph's own look while it is edited; the settings for new text come back afterwards
@@ -467,6 +501,18 @@ function wire() {
         else if (doc && e.key === "PageUp") goTo(pageIndex - 1);
     });
     // a phone keyboard opening changes only the window height: the editing goes on; a new width (turning the phone) ends it
+    // "Read aloud" (a browser that cannot speak keeps the button hidden)
+    if (app.canRead && app.canRead()) {
+        $("readBtn").classList.remove("d-none");
+        reader = app.readAloud($("readBtn"), {
+            lang: function () { return "auto"; },
+            blocks: readBlocks,
+            from: function () { return function (b) { return b.page >= pageIndex; }; },
+            onBlock: markRead,
+            onEnd: function () { $("readMark").classList.add("d-none"); },
+            message: function (s) { if (s) status(s, true); }
+        });
+    }
     let lastWidth = window.innerWidth;
     window.addEventListener("resize", function () {
         if (window.innerWidth === lastWidth) return;

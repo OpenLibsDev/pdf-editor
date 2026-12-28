@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "右下",
  "wmpos.fill": "ページ全体",
  "logWmPicked": "透かし画像：{name}",
- "logWatermark": "{n} ページに透かしを追加しました"
+ "logWatermark": "{n} ページに透かしを追加しました",
+ "readNoText": "このPDFには読み上げられるテキストがありません。ページがスキャンした画像なのかもしれません。"
 }

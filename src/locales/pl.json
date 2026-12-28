@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Na dole po prawej",
  "wmpos.fill": "Cała strona",
  "logWmPicked": "Obraz znaku wodnego: {name}",
- "logWatermark": "Znak wodny dodano na stronach: {n}"
+ "logWatermark": "Znak wodny dodano na stronach: {n}",
+ "readNoText": "Ten PDF nie zawiera tekstu do przeczytania na głos: strony mogą być zeskanowanymi obrazami."
 }

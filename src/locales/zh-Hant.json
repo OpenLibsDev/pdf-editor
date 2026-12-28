@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "右下",
  "wmpos.fill": "整頁",
  "logWmPicked": "浮水印圖片：{name}",
- "logWatermark": "已在 {n} 頁加入浮水印"
+ "logWatermark": "已在 {n} 頁加入浮水印",
+ "readNoText": "此 PDF 中沒有可朗讀的文字：頁面可能是掃描的圖片。"
 }

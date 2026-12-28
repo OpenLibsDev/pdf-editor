@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Neðst til hægri",
  "wmpos.fill": "Öll síðan",
  "logWmPicked": "Mynd vatnsmerkis: {name}",
- "logWatermark": "Vatnsmerki sett á síður: {n}"
+ "logWatermark": "Vatnsmerki sett á síður: {n}",
+ "readNoText": "Í þessu PDF er enginn texti til að lesa upphátt: síðurnar gætu verið skannaðar myndir."
 }

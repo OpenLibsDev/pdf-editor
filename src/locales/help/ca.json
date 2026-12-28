@@ -30,7 +30,7 @@
   ],
   [
    "Pàgines",
-   "Les miniatures mostren totes les pàgines; un clic obre la pàgina. Els botons de sobre giren la pàgina, la mouen abans o després, n'insereixen una en blanc després, la dupliquen, afegeixen al final les pàgines d'un altre PDF o l'eliminen. Sota la pàgina hi ha les fletxes de pàgina i el zoom."
+   "Les miniatures mostren totes les pàgines; un clic obre la pàgina. Els botons de sobre giren la pàgina, la mouen abans o després, n'insereixen una en blanc després, la dupliquen, afegeixen al final les pàgines d'un altre PDF o l'eliminen. Sota la pàgina hi ha les fletxes de pàgina i el zoom. El botó de l'altaveu, al costat, llegeix el document en veu alta amb les veus del dispositiu a partir de la pàgina actual i marca el paràgraf que es llegeix; torneu-lo a prémer per aturar-lo."
   ],
   [
    "Marca d’aigua",

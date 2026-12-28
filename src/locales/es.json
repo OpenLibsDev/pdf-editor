@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Abajo a la derecha",
  "wmpos.fill": "Página entera",
  "logWmPicked": "Imagen de la marca de agua: {name}",
- "logWatermark": "Marca de agua añadida en {n} página(s)"
+ "logWatermark": "Marca de agua añadida en {n} página(s)",
+ "readNoText": "Este PDF no tiene texto para leer en voz alta: puede que sus páginas sean imágenes escaneadas."
 }

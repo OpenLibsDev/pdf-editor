@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Dolje desno",
  "wmpos.fill": "Cijela stranica",
  "logWmPicked": "Slika vodenog žiga: {name}",
- "logWatermark": "Vodeni žig dodan na stranica: {n}"
+ "logWatermark": "Vodeni žig dodan na stranica: {n}",
+ "readNoText": "Ovaj PDF nema teksta za čitanje naglas: stranice su možda skenirane slike."
 }

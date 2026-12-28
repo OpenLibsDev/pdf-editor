@@ -30,7 +30,7 @@
   ],
   [
    "Stranice",
-   "Minijature prikazuju sve stranice; klik otvara stranicu. Gumbi iznad njih okreću stranicu, pomiču je ranije ili kasnije, umeću praznu stranicu iza nje, dupliciraju je, dodaju na kraj stranice drugog PDF-a ili je brišu. Ispod stranice su strelice stranica i zumiranje."
+   "Minijature prikazuju sve stranice; klik otvara stranicu. Gumbi iznad njih okreću stranicu, pomiču je ranije ili kasnije, umeću praznu stranicu iza nje, dupliciraju je, dodaju na kraj stranice drugog PDF-a ili je brišu. Ispod stranice su strelice stranica i zumiranje. Gumb sa zvučnikom pokraj njih čita dokument naglas glasovima vašeg uređaja od trenutne stranice i označava odlomak koji se čita; pritisnite ga ponovno da biste zaustavili čitanje."
   ],
   [
    "Vodeni žig",

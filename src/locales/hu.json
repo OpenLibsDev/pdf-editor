@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Jobb alul",
  "wmpos.fill": "Teljes oldal",
  "logWmPicked": "Vízjel képe: {name}",
- "logWatermark": "Vízjel hozzáadva ennyi oldalhoz: {n}"
+ "logWatermark": "Vízjel hozzáadva ennyi oldalhoz: {n}",
+ "readNoText": "Ebben a PDF-ben nincs felolvasható szöveg: lehet, hogy az oldalak beszkennelt képek."
 }

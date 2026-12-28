@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "右下",
  "wmpos.fill": "整页",
  "logWmPicked": "水印图片：{name}",
- "logWatermark": "已在 {n} 页添加水印"
+ "logWatermark": "已在 {n} 页添加水印",
+ "readNoText": "此 PDF 中没有可朗读的文字：页面可能是扫描的图片。"
 }

@@ -15,13 +15,14 @@
     <div id="stage" class="pe-stage d-inline-block position-relative shadow-sm bg-white mw-100">
       <canvas id="pageCanvas" class="d-block mw-100"></canvas>
       <canvas id="overlayCanvas" class="position-absolute top-0 start-0 w-100 h-100"></canvas>
+      <div id="readMark" class="pe-read d-none" aria-hidden="true"></div>
       <textarea id="editBox" class="pe-edit position-absolute d-none" spellcheck="false"></textarea>
     </div>
     <div id="emptyHint" class="text-secondary py-5" data-i18n="openHint">Open a PDF in Import, or start a new empty one there.</div>
   </div>
 </template>
 
-<!-- pages and zoom -->
+<!-- pages, zoom and "Read aloud" (the text of the pages, from this one on; shown where the browser can speak) -->
 <template data-block="result-foot">
   <div class="card-footer d-flex flex-wrap align-items-center gap-2">
           <div class="btn-group btn-group-sm">
@@ -34,6 +35,7 @@
             <span id="zoomVal" class="btn btn-outline-secondary pe-none">100%</span>
             <button id="zoomInBtn" class="btn btn-outline-secondary" type="button" data-i18n-title="zoomIn" disabled title="Zoom in"><i class="bi bi-zoom-in"></i></button>
           </div>
+          <button id="readBtn" class="btn btn-sm btn-outline-secondary d-none" type="button" aria-pressed="false" disabled title="Read aloud"><i class="bi bi-volume-up" aria-hidden="true"></i></button>
           <div id="peStatus" class="small text-secondary ms-auto text-truncate" role="status"></div>
         </div>
 </template>

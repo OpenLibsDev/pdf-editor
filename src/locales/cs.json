@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Vpravo dole",
  "wmpos.fill": "Celá stránka",
  "logWmPicked": "Obrázek vodoznaku: {name}",
- "logWatermark": "Vodoznak přidán na stránky: {n}"
+ "logWatermark": "Vodoznak přidán na stránky: {n}",
+ "readNoText": "Toto PDF neobsahuje žádný text k přečtení nahlas: stránky jsou možná naskenované obrázky."
 }

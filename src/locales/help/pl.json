@@ -30,7 +30,7 @@
   ],
   [
    "Strony",
-   "Miniatury pokazują wszystkie strony; kliknięcie otwiera stronę. Przyciski nad nimi obracają stronę, przesuwają ją wcześniej lub później, wstawiają za nią pustą stronę, duplikują ją, dodają na końcu strony innego PDF lub ją usuwają. Pod stroną są strzałki stron i powiększenie."
+   "Miniatury pokazują wszystkie strony; kliknięcie otwiera stronę. Przyciski nad nimi obracają stronę, przesuwają ją wcześniej lub później, wstawiają za nią pustą stronę, duplikują ją, dodają na końcu strony innego PDF lub ją usuwają. Pod stroną są strzałki stron i powiększenie. Przycisk z głośnikiem obok nich czyta dokument na głos głosami urządzenia od bieżącej strony i zaznacza czytany akapit; naciśnij go ponownie, aby zatrzymać."
   ],
   [
    "Znak wodny",

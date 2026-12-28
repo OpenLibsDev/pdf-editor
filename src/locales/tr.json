@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Sağ alt",
  "wmpos.fill": "Tüm sayfa",
  "logWmPicked": "Filigran resmi: {name}",
- "logWatermark": "Filigran {n} sayfaya eklendi"
+ "logWatermark": "Filigran {n} sayfaya eklendi",
+ "readNoText": "Bu PDF’de sesli okunacak metin yok: sayfalar taranmış görüntüler olabilir."
 }

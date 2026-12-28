@@ -97,5 +97,6 @@
  "wmpos.bottomRight": "Behean eskuinean",
  "wmpos.fill": "Orri osoa",
  "logWmPicked": "Ur-markaren irudia: {name}",
- "logWatermark": "Ur-marka {n} orritan gehitu da"
+ "logWatermark": "Ur-marka {n} orritan gehitu da",
+ "readNoText": "PDF honek ez du ozen irakurtzeko testurik: agian orrialdeak eskaneatutako irudiak dira."
 }
