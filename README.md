@@ -6,6 +6,13 @@
 
 [Live app](https://openlibs.dev/en/app/pdf-editor/) · [Documentation](https://openlibs.dev/en/lib/pdf-editor/) · [Demo page](demo/index.html) · [npm](https://www.npmjs.com/package/@openlibsdev/pdf-editor) · [All OpenLibs libraries](https://openlibs.dev/en/lib/)
 
+<a href="https://openlibs.dev/en/app/pdf-editor/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenLibsDev/pdf-editor/main/.github/screenshots/dark.png">
+    <img src="https://raw.githubusercontent.com/OpenLibsDev/pdf-editor/main/.github/screenshots/light.png" alt="PDF editor: the app" width="880">
+  </picture>
+</a>
+
 `@openlibsdev/pdf-editor` is the code of the free [PDF editor](https://openlibs.dev/en/app/pdf-editor/) app on OpenLibs, in two parts:
 
 - **the library** — `import PdfEditor from "@openlibsdev/pdf-editor"`: an ES module with no interface and no texts, for your own UI;
