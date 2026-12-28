@@ -32,12 +32,19 @@
   },
   "keywords": [
     "openlibs",
-    "esm",
     "browser",
-    "bootstrap",
-    "i18n",
+    "esm",
     "pdf",
-    "editor"
+    "pdf-editor",
+    "edit-pdf",
+    "pdfium",
+    "wasm",
+    "merge-pdf",
+    "annotate",
+    "redact",
+    "rotate",
+    "bootstrap",
+    "i18n"
   ],
   "license": "MIT",
   "author": {
